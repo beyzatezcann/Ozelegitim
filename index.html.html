@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyza Tezcan | İstanbul Özel Eğitim Öğretmeni - Yüz Yüze ve Online</title>
+    <meta name="description" content="Beyza Tezcan - İstanbul özel eğitim öğretmeni. Yüz yüze ve online özel eğitim desteği; otizm, disleksi, özel öğrenme güçlüğü, DEHB ve zihin yetersizliği alanlarında bilimsel temelli eğitim.">
+    <meta name="keywords" content="beyza tezcan özel eğitim, özel eğitim öğretmeni, istanbul özel eğitim, otizm özel eğitim, disleksi özel eğitim, dehb özel eğitim, zihin yetersizliği, online özel eğitim, eğitici oyunlar">
+    <meta name="author" content="Beyza Tezcan">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sites.google.com/view/beyzatezcanozelegitim">
+    <meta property="og:title" content="Beyza Tezcan | İstanbul Özel Eğitim Öğretmeni - Yüz Yüze ve Online">
+    <meta property="og:description" content="İstanbul'da yüz yüze ve online özel eğitim desteği, veli rehberi ve eğitici oyunlar.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sites.google.com/view/beyzatezcanozelegitim">
+
+    <!-- Yapılandırılmış Veri (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Beyza Tezcan",
+      "jobTitle": "Özel Eğitim Öğretmeni",
+      "email": "mailto:beyzatezcan.egt@gmail.com",
+      "url": "https://sites.google.com/view/beyzatezcanozelegitim",
+      "sameAs": [
+        "https://www.instagram.com/ozelegitimbeyzaa/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "İstanbul",
+        "addressCountry": "TR"
+      }
+    }
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0F172A',
+                            light: '#1E293B',
+                            blue: '#1E3A8A'
+                        },
+                        teal: {
+                            DEFAULT: '#0D9488',
+                            dark: '#0F766E',
+                            light: '#CCFBF1',
+                            soft: '#F0FDFA'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FFFFFF;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        /* Sekme geçiş animasyonu */
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.35s ease-in-out;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Özel kaydırma çubuğu (Instagram carousel için) */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Akordeon geçişi */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease-out;
+        }
+        .accordion-item.open .accordion-content {
+            max-height: 1200px;
+        }
+        .accordion-item.open .accordion-icon {
+            transform: rotate(180deg);
+        }
+        /* Oyun kartı hover efekti */
+        .game-option:hover {
+            transform: translateY(-2px);
+        }
+        .game-option:active {
+            transform: translateY(0);
+        }
+        /* Hafıza kartı (Eşini Bulma) stilleri */
+        .memory-card {
+            aspect-ratio: 1 / 1;
+            transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+        .memory-card:active {
+            transform: scale(0.96);
+        }
+        .memory-card.matched {
+            background-color: #ECFDF5 !important;
+            border-color: #10B981 !important;
+            color: #065F46;
+            cursor: default;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900">
+
+    <!-- Üst Yapışkan Navigasyon -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo / İsim -->
+                <button onclick="switchMainTab('home')" class="flex items-center gap-3 text-left group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-teal-600 to-teal-700 text-white flex items-center justify-center shadow-md shadow-teal-600/20 group-hover:scale-105 transition-transform">
+                        <span class="font-extrabold text-lg tracking-tight">BT</span>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold text-slate-900 leading-tight tracking-tight">Beyza Tezcan</span>
+                        <span class="block text-xs font-semibold text-teal-700 uppercase tracking-wider">Özel Eğitim Öğretmeni</span>
+                    </div>
+                </button>
+
+                <!-- Masaüstü Sekme Menüsü -->
+                <nav class="hidden lg:flex items-center gap-1 bg-slate-100/80 p-1.5 rounded-2xl border border-slate-200/60" aria-label="Ana Menü">
+                    <button data-tab="home" class="nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-white text-teal-700 shadow-sm">
+                        Ana Sayfa
+                    </button>
+                    <button data-tab="trainings" class="nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+                        Eğitimlerim
+                    </button>
+                    <button data-tab="guide" class="nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+                        Veli Rehberi
+                    </button>
+                    <button data-tab="games" class="nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5">
+                        <i class="ph-fill ph-game-controller text-teal-600 text-base"></i> Eğitici Oyunlar
+                    </button>
+                    <button data-tab="instagram" class="nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all">
+                        Instagram
+                    </button>
+                </nav>
+
+                <!-- Sağ Hızlı Aksiyon -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="switchMainTab('contact')" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-all shadow-sm hover:shadow-md">
+                        <span>Eğitim ve Destek Talebi Oluştur</span>
+                        <i class="ph-bold ph-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Mobil Menü Butonu -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors" aria-label="Menüyü Aç">
+                    <i class="ph-bold ph-list text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-1.5 shadow-lg">
+            <button data-tab="home" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-teal-50 text-teal-700">Ana Sayfa / Hakkımda</button>
+            <button data-tab="trainings" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Eğitimlerim & Çalışma Alanları</button>
+            <button data-tab="guide" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Veli Rehberi</button>
+            <button data-tab="games" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2">
+                <i class="ph-fill ph-game-controller text-teal-600 text-lg"></i> Eğitici Oyunlar Merkezi
+            </button>
+            <button data-tab="instagram" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Instagram Paylaşımları</button>
+            <button data-tab="contact" class="mobile-nav-btn w-full text-center px-4 py-3 rounded-xl text-sm font-bold bg-slate-900 text-white mt-2">Eğitim ve Destek Talebi Oluştur</button>
+        </div>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="min-h-[75vh]">
+
+        <!-- ======================================================= -->
+        <!-- 1. SEKME: ANA SAYFA / HAKKIMDA                          -->
+        <!-- ======================================================= -->
+        <section id="tab-home" class="tab-panel active">
+            <!-- Hero Alanı -->
+            <div class="relative overflow-hidden bg-gradient-to-b from-slate-50/90 via-white to-white pt-14 pb-20 lg:pt-24 lg:pb-28 border-b border-slate-100">
+                <div class="absolute inset-0 pointer-events-none opacity-40" style="background-image: radial-gradient(#0D9488 0.75px, transparent 0.75px); background-size: 28px 28px;"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <!-- Sol Metin -->
+                        <div class="lg:col-span-7 space-y-7">
+                            <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-teal-50 border border-teal-200/70 text-teal-800 text-xs sm:text-sm font-semibold">
+                                <span class="flex items-center gap-1.5"><i class="ph-fill ph-map-pin text-teal-600"></i> Yüz Yüze ve Online</span>
+                            </div>
+
+                            <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                                Bireysel ve <span class="text-teal-700">Bilimsel Temelli</span> Özel Eğitim Desteği
+                            </h1>
+
+                            <p class="text-lg text-slate-600 leading-relaxed max-w-2xl">
+                                Her çocuğun ve bireyin öğrenme yolculuğu kendine özgüdür. Otizm Spektrum Bozukluğu, Özel Öğrenme Güçlüğü (Disleksi, Diskalkuli, Disgrafi), Zihin Yetersizliği ve DEHB başta olmak üzere pek çok yaş ve tanı grubu ile bireyselleştirilmiş, şefkatli ve kanıta dayalı özel eğitim çalışmaları yürütüyorum.
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                                <button onclick="switchMainTab('contact')" class="inline-flex items-center justify-center gap-2.5 bg-teal-700 hover:bg-teal-800 text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-teal-700/20 transition-all text-base">
+                                    <i class="ph-bold ph-calendar-plus text-xl"></i>
+                                    <span>Eğitim ve Destek Talebi Oluştur</span>
+                                </button>
+                                <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 font-bold px-7 py-4 rounded-2xl shadow-sm transition-all text-base">
+                                    <i class="ph-fill ph-instagram-logo text-xl text-pink-600"></i>
+                                    <span>Instagram'da İncele</span>
+                                </a>
+                            </div>
+
+                            <!-- Kısa Güven Rozetleri -->
+                            <div class="pt-6 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-slate-200/80">
+                                <div class="flex items-start gap-2.5">
+                                    <i class="ph-fill ph-graduation-cap text-teal-600 text-xl mt-0.5"></i>
+                                    <div>
+                                        <p class="text-xs font-bold text-slate-900">İÜ-Cerrahpaşa</p>
+                                        <p class="text-xs text-slate-500">Lisans & Yüksek Lisans</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-2.5">
+                                    <i class="ph-fill ph-certificate text-teal-600 text-xl mt-0.5"></i>
+                                    <div>
+                                        <p class="text-xs font-bold text-slate-900">PREP • ETEÇOM 2</p>
+                                        <p class="text-xs text-slate-500">RBT • ABA Sertifikalı</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-2.5 col-span-2 sm:col-span-1">
+                                    <i class="ph-fill ph-users-three text-teal-600 text-xl mt-0.5"></i>
+                                    <div>
+                                        <p class="text-xs font-bold text-slate-900">Geniş Kapsam</p>
+                                        <p class="text-xs text-slate-500">Farklı Yaş & Tanı Grupları</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sağ Profil Kartı -->
+                        <div class="lg:col-span-5">
+                            <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-xl shadow-slate-200/50 relative">
+                                <div class="absolute -top-4 -right-4 w-24 h-24 bg-teal-100 rounded-full blur-2xl opacity-70 pointer-events-none"></div>
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-2xl font-extrabold shadow-md">
+                                        BT
+                                    </div>
+                                    <div>
+                                        <h2 class="text-xl font-extrabold text-slate-900">Beyza Tezcan</h2>
+                                        <p class="text-sm font-semibold text-teal-700">Özel Eğitim Öğretmeni</p>
+                                        <p class="text-xs text-slate-500 flex items-center gap-1 mt-0.5"><i class="ph-fill ph-map-pin"></i> İstanbul & Online</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                                    <p>
+                                        <strong>İstanbul Üniversitesi-Cerrahpaşa</strong> Özel Eğitim Öğretmenliği lisans mezunuyum. Aynı üniversitede yüksek lisans eğitimime devam ederek akademik bilgi birikimimi saha uygulamalarıyla birleştiriyorum.
+                                    </p>
+                                    <p>
+                                        Çalışmalarımda yaş veya tanı grubunu sınırlandırmadan; her öğrencinin güçlü yönlerini merkeze alan, aileyle şeffaf iş birliği içinde ilerleyen ve kalıcı beceri kazandıran yapılandırılmış programlar uyguluyorum.
+                                    </p>
+                                </div>
+                                <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
+                                    <a href="mailto:beyzatezcan.egt@gmail.com" class="text-xs font-semibold text-slate-700 hover:text-teal-700 flex items-center gap-1.5 transition-colors">
+                                        <i class="ph-fill ph-envelope-simple text-teal-600 text-base"></i>
+                                        beyzatezcan.egt@gmail.com
+                                    </a>
+                                    <button onclick="switchMainTab('games')" class="text-xs font-bold text-teal-700 hover:text-teal-900 flex items-center gap-1">
+                                        Oyunları Dene <i class="ph-bold ph-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Çalışma Yaklaşımı & İlkeler -->
+            <div class="py-20 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-14">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Eğitim Felsefem</span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Çalışma Yaklaşımım ve İlkelerim</h2>
+                        <p class="mt-3 text-slate-600">Bilimsel dayanaklı yöntemleri çocuğun ilgi alanları ve aile yaşamının gerçekleriyle buluşturarak sürdürülebilir gelişim hedefliyorum.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-2xl mb-4">
+                                <i class="ph-fill ph-blueprint"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 mb-2">Yapılandırılmış Öğretim</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Her ders öncesinde öğrencinin performans düzeyine göre planlanmış, net hedefleri olan ve adım adım ilerleyen sistemli bir süreç yürütülür.</p>
+                        </div>
+
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-800 flex items-center justify-center text-2xl mb-4">
+                                <i class="ph-fill ph-puzzle-piece"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 mb-2">Somut & Dokunsal Materyaller</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Soyut kavramlar görsel kartlar, dokunsal etkinlikler ve dijital oyunlarla somutlaştırılır; öğrenme kalıcı ve keyifli hale getirilir.</p>
+                        </div>
+
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center text-2xl mb-4">
+                                <i class="ph-fill ph-handshake"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 mb-2">Aile İş Birliği</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Eğitimin okul ve ders saati dışında da devam etmesi için velilere düzenli geri bildirim ve evde uygulanabilir pratik öneriler sunulur.</p>
+                        </div>
+
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-2xl mb-4">
+                                <i class="ph-fill ph-user-focus"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 mb-2">Bireyselleştirilmiş Eğitim Planı</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Tek tip program yerine her bireyin hızı, duyusal hassasiyetleri ve güçlü yönleri dikkate alınarak özel hedefler belirlenir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hızlı Geçiş Kartları -->
+            <div class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <button onclick="switchMainTab('guide')" class="group text-left bg-slate-50 hover:bg-teal-50/70 border border-slate-200 hover:border-teal-200 rounded-2xl p-6 transition-all">
+                            <i class="ph-fill ph-book-open-text text-3xl text-teal-700 mb-3 block"></i>
+                            <h3 class="font-bold text-slate-900 text-lg mb-1">Veli Rehberi</h3>
+                            <p class="text-sm text-slate-600 mb-4">Otizm, disleksi, DEHB ve zihin yetersizliği belirtileri ile evde uygulanabilecek etkinlik önerileri.</p>
+                            <span class="text-sm font-bold text-teal-700 inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">İncele <i class="ph-bold ph-arrow-right"></i></span>
+                        </button>
+
+                        <button onclick="switchMainTab('games')" class="group text-left bg-slate-50 hover:bg-teal-50/70 border border-slate-200 hover:border-teal-200 rounded-2xl p-6 transition-all">
+                            <i class="ph-fill ph-game-controller text-3xl text-teal-700 mb-3 block"></i>
+                            <h3 class="font-bold text-slate-900 text-lg mb-1">Eğitici Oyunlar</h3>
+                            <p class="text-sm text-slate-600 mb-4">Kavramlar, eş/zıt anlam, sesli okuma-yazma, ritmik sayma, toplama-çıkarma ve meslekler oyunları.</p>
+                            <span class="text-sm font-bold text-teal-700 inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">Oynamaya Başla <i class="ph-bold ph-arrow-right"></i></span>
+                        </button>
+
+                        <button onclick="switchMainTab('trainings')" class="group text-left bg-slate-50 hover:bg-teal-50/70 border border-slate-200 hover:border-teal-200 rounded-2xl p-6 transition-all">
+                            <i class="ph-fill ph-certificate text-3xl text-teal-700 mb-3 block"></i>
+                            <h3 class="font-bold text-slate-900 text-lg mb-1">Eğitimlerim & Sertifikalar</h3>
+                            <p class="text-sm text-slate-600 mb-4">PREP, ETEÇOM 2, RBT ve ABA uygulamalı eğitim sertifikalarım ve akademik geçmişim.</p>
+                            <span class="text-sm font-bold text-teal-700 inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">Görüntüle <i class="ph-bold ph-arrow-right"></i></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- 2. SEKME: EĞİTİMLERİM & ÇALIŞMA ALANLARI                -->
+        <!-- ======================================================= -->
+        <section id="tab-trainings" class="tab-panel py-16 bg-slate-50/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+                
+                <!-- Akademik Geçmiş -->
+                <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/80 shadow-sm">
+                    <div class="max-w-3xl">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Akademik Özgeçmiş</span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Eğitim Geçmişim</h2>
+                        <div class="mt-6 space-y-5">
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center shrink-0">
+                                    <i class="ph-fill ph-student text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900">Yüksek Lisans — Özel Eğitim</h3>
+                                    <p class="text-sm font-semibold text-teal-700">İstanbul Üniversitesi-Cerrahpaşa</p>
+                                    <p class="text-sm text-slate-600 mt-1">Eğitimim devam etmektedir. Güncel bilimsel araştırmaları ve müdahale yaklaşımlarını yakından takip ediyorum.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
+                                    <i class="ph-fill ph-graduation-cap text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900">Lisans — Özel Eğitim Öğretmenliği</h3>
+                                    <p class="text-sm font-semibold text-slate-700">İstanbul Üniversitesi-Cerrahpaşa</p>
+                                    <p class="text-sm text-slate-600 mt-1">Farklı gelişim gösteren bireylerin değerlendirilmesi, bireyselleştirilmiş eğitim programı hazırlanması ve uygulama becerileri üzerine lisans eğitimi.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sertifikalar / Eğitimlerim -->
+                <div>
+                    <div class="mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Mesleki Gelişim</span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Eğitimlerim & Sertifikalarım</h2>
+                        <p class="mt-2 text-slate-600">Bilimsel dayanaklı ve uluslararası geçerliliği olan programlarla desteklenen uygulama yeterliliklerim.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- PREP -->
+                        <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-teal-300 transition-all">
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 text-xs font-extrabold tracking-wide">UYGULAYICI</div>
+                                <i class="ph-fill ph-book-open text-2xl text-teal-600"></i>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-1">PREP</h3>
+                            <p class="text-sm font-semibold text-teal-700 mb-3">PASS Reading Enhancement Program Uygulayıcı Eğitimi</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Bilişsel süreçlere (Planlama, Dikkat, Eşzamanlı ve Ardıl İşlemleme) dayalı olarak okuma güçlüğü ve öğrenme güçlüğü yaşayan öğrencilerin okuma-anlama becerilerini geliştirmeyi amaçlayan yapılandırılmış müdahale programıdır.
+                            </p>
+                        </div>
+
+                        <!-- ETEÇOM 2 -->
+                        <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-teal-300 transition-all">
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 text-xs font-extrabold tracking-wide">SERTİFİKALI</div>
+                                <i class="ph-fill ph-chat-circle-dots text-2xl text-teal-600"></i>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-1">ETEÇOM 2</h3>
+                            <p class="text-sm font-semibold text-teal-700 mb-3">Etkileşim Temelli Erken Çocuklukta Müdahale Programı Uygulayıcı Sertifikası</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Erken çocukluk döneminde ebeveyn-çocuk etkileşimini güçlendirerek iletişim, oyun ve sosyal-duygusal gelişimi doğal ortamlarda desteklemeye odaklanan bilimsel temelli müdahale programıdır.
+                            </p>
+                        </div>
+
+                        <!-- RBT -->
+                        <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-teal-300 transition-all">
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div class="px-3 py-1 rounded-lg bg-blue-50 text-blue-800 text-xs font-extrabold tracking-wide">ULUSLARARASI</div>
+                                <i class="ph-fill ph-shield-check text-2xl text-blue-700"></i>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-1">RBT</h3>
+                            <p class="text-sm font-semibold text-blue-800 mb-3">Registered Behavior Technician Eğitim Sertifikası</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Uygulamalı Davranış Analizi ilkeleri doğrultusunda beceri öğretimi, veri toplama, davranış yönetimi ve etik standartlar konusunda yetkinlik kazandıran eğitim sertifikasıdır.
+                            </p>
+                        </div>
+
+                        <!-- ABA -->
+                        <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:border-teal-300 transition-all">
+                            <div class="flex items-start justify-between gap-4 mb-4">
+                                <div class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold tracking-wide">SERTİFİKA PROGRAMI</div>
+                                <i class="ph-fill ph-chart-line-up text-2xl text-emerald-700"></i>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-1">ABA</h3>
+                            <p class="text-sm font-semibold text-emerald-800 mb-3">Uygulamalı Davranış Analizi Sertifika Programı</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Özellikle iletişim, sosyal beceri, öz bakım ve akademik becerilerin öğretiminde olumlu pekiştirme ve sistematik veri takibi kullanan kanıta dayalı eğitim yaklaşımıdır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Çalışma Alanları -->
+                <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/80 shadow-sm">
+                    <div class="max-w-3xl mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Kapsam</span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Başlıca Çalışma Alanlarım</h2>
+                        <p class="mt-2 text-slate-600">
+                            Pek çok yaş grubu ve pek çok tanı grubu ile çalışıyorum; yaş veya tanı sınırlandırması yapmaksızın her bireyin ihtiyacına özel eğitim planı oluşturuyorum.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                            <i class="ph-fill ph-puzzle-piece text-2xl text-teal-700 mb-2"></i>
+                            <h3 class="font-bold text-slate-900 mb-1">Otizm Spektrum Bozukluğu</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">İletişim, ortak dikkat, oyun becerileri, sosyal etkileşim ve davranış desteği.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                            <i class="ph-fill ph-text-aa text-2xl text-teal-700 mb-2"></i>
+                            <h3 class="font-bold text-slate-900 mb-1">Özel Öğrenme Güçlüğü</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">Disleksi, diskalkuli ve disgrafi alanlarında okuma, yazma, matematik ve bilişsel destek.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                            <i class="ph-fill ph-heart-half text-2xl text-teal-700 mb-2"></i>
+                            <h3 class="font-bold text-slate-900 mb-1">Zihin Yetersizliği</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">Kavram öğretimi, akademik temel beceriler, öz bakım ve bağımsız yaşam becerileri.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                            <i class="ph-fill ph-lightning text-2xl text-teal-700 mb-2"></i>
+                            <h3 class="font-bold text-slate-900 mb-1">DEHB ve Diğer Alanlar</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">Dikkat, odaklanma, dürtü kontrolü, çalışma alışkanlığı ve zaman yönetimi desteği.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- 3. SEKME: VELİ REHBERİ (BİLGİLENDİRME MERKEZİ)          -->
+        <!-- ======================================================= -->
+        <section id="tab-guide" class="tab-panel py-16 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Bilgilendirme Merkezi</span>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Veli Rehberi</h2>
+                    <p class="mt-3 text-slate-600">Çocuğunuzun gelişim sürecinde farkındalık kazanmanız ve evde destekleyici ortamlar oluşturmanız için hazırlanan sade, pratik rehber.</p>
+                </div>
+
+                <!-- Akordeon Başlıkları -->
+                <div class="space-y-4">
+                    <!-- 1. Otizm -->
+                    <div class="accordion-item open bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+                        <button class="accordion-btn w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-100/70 transition-colors">
+                            <div class="flex items-center gap-3">
+                                <span class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center"><i class="ph-fill ph-puzzle-piece text-xl"></i></span>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Otizm Spektrum Bozukluğu</h3>
+                                    <p class="text-xs text-slate-500">Erken belirtiler, evde neler yapılabilir ve etkinlik önerileri</p>
+                                </div>
+                            </div>
+                            <i class="accordion-icon ph-bold ph-caret-down text-slate-500 text-xl transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content bg-white border-t border-slate-100">
+                            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-magnifying-glass text-teal-600"></i> Erken Belirtiler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li>İsmi söylendiğinde bakmama veya geç tepki verme.</li>
+                                        <li>Göz temasının sınırlı olması, ortak dikkat geliştirmede güçlük.</li>
+                                        <li>İşaret parmağıyla isteklerini göstermede veya jest kullanımında gecikme.</li>
+                                        <li>Tekrarlayıcı hareketler veya rutin değişikliklerine yoğun tepki.</li>
+                                        <li>Oyuncakları amacına uygun oynamak yerine sıraya dizme veya döndürme.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-house-line text-teal-600"></i> Evde Neler Yapılabilir & Etkinlikler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li><strong>Günlük Rutin:</strong> Görsel çizelgelerle günün akışını önceden görünür kılın.</li>
+                                        <li><strong>Kısa ve Net Cümleler:</strong> Yönergeleri sade, tek adımlı ve göz hizasına inerek verin.</li>
+                                        <li><strong>Etkileşimli Oyun:</strong> Baloncuk üfleme, sırayla top yuvarlama ve saklambaç gibi ortak dikkat oyunları oynayın.</li>
+                                        <li><strong>İlgi Alanından Başlayın:</strong> Çocuğun sevdiği nesneleri iletişimi başlatmak için köprü olarak kullanın.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Disleksi & ÖÖG -->
+                    <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+                        <button class="accordion-btn w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-100/70 transition-colors">
+                            <div class="flex items-center gap-3">
+                                <span class="w-10 h-10 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center"><i class="ph-fill ph-book-open text-xl"></i></span>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Disleksi ve Özel Öğrenme Güçlüğü</h3>
+                                    <p class="text-xs text-slate-500">Belirtiler, okuma-yazma destekleyici yaklaşımlar</p>
+                                </div>
+                            </div>
+                            <i class="accordion-icon ph-bold ph-caret-down text-slate-500 text-xl transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content bg-white border-t border-slate-100">
+                            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-magnifying-glass text-blue-700"></i> Başlıca Belirtiler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li>Benzer harfleri (b-d, p-q, m-n) veya sayıları (6-9, 12-21) karıştırma.</li>
+                                        <li>Okuma hızının yavaş olması, hece atlama veya satır kaybetme.</li>
+                                        <li>Sağ-sol, dün-bugün, mevsimler gibi yön ve zaman kavramlarında zorlanma.</li>
+                                        <li>Yazarken harf düşürme, ayna yazımı veya okunaksız yazı.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-pencil-line text-blue-700"></i> Evde Neler Yapılabilir & Etkinlikler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li><strong>Çok Duyulu Öğrenme:</strong> Harfleri oyun hamuruyla yapın, kum tepsisine veya sırtına çizerek çalışın.</li>
+                                        <li><strong>Kısa Süreli Okuma:</strong> Baskı kurmadan, renkli okuma cetveliyle günde 10 dakikalık keyifli okumalar yapın.</li>
+                                        <li><strong>Sesli Kitap & Sohbet:</strong> Çocuğunuzun okuduğunu anlamasını güçlendirmek için metin sonrası "Sence ne olurdu?" gibi sorular sorun.</li>
+                                        <li><strong>Güçlü Yönleri Vurgulayın:</strong> Çizim, spor veya müzik gibi başarılı olduğu alanları mutlaka destekleyin.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. DEHB -->
+                    <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+                        <button class="accordion-btn w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-100/70 transition-colors">
+                            <div class="flex items-center gap-3">
+                                <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center"><i class="ph-fill ph-lightning text-xl"></i></span>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Dikkat Eksikliği ve Hiperaktivite Bozukluğu (DEHB)</h3>
+                                    <p class="text-xs text-slate-500">Belirtiler, çalışma ortamı düzenleme ve zaman yönetimi</p>
+                                </div>
+                            </div>
+                            <i class="accordion-icon ph-bold ph-caret-down text-slate-500 text-xl transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content bg-white border-t border-slate-100">
+                            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-magnifying-glass text-amber-700"></i> Başlıca Belirtiler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li>Ödev veya görevlere başlamakta ve sürdürmekte zorlanma.</li>
+                                        <li>Eşyalarını sık sık unutma veya kaybetme, dağınık çalışma alanı.</li>
+                                        <li>Sırasını beklemekte güçlük çekme, konuşurken söz kesme.</li>
+                                        <li>Uzun süre oturmakta zorlanma ve sürekli hareket etme ihtiyacı.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-clock text-amber-700"></i> Evde Neler Yapılabilir & Etkinlikler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li><strong>Sade Çalışma Masası:</strong> Masada yalnızca o anki ders materyalini bulundurun.</li>
+                                        <li><strong>Zamanlayıcı Kullanımı:</strong> Ödevleri 10-15 dakikalık küçük parçalara bölüp kısa hareket molaları verin.</li>
+                                        <li><strong>Görsel Kontrol Listesi:</strong> Yapılacak işleri madde madde yazıp tamamlandıkça üzerini çizmesini sağlayın.</li>
+                                        <li><strong>Dikkat Oyunları:</strong> Fark bulma, labirent, hafıza kartları ve ritim takibi oyunları oynayın.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Zihin Yetersizliği -->
+                    <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+                        <button class="accordion-btn w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-100/70 transition-colors">
+                            <div class="flex items-center gap-3">
+                                <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center"><i class="ph-fill ph-heart-half text-xl"></i></span>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Zihin Yetersizliği</h3>
+                                    <p class="text-xs text-slate-500">Bağımsız yaşam, öz bakım ve somutlaştırılmış öğrenme</p>
+                                </div>
+                            </div>
+                            <i class="accordion-icon ph-bold ph-caret-down text-slate-500 text-xl transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content bg-white border-t border-slate-100">
+                            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-info text-emerald-700"></i> Temel Özellikler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li>Kavramları öğrenme ve yeni durumlara genelleme hızının farklı olması.</li>
+                                        <li>Soyut bilgilerden çok somut ve görsel deneyimlerle daha kolay öğrenme.</li>
+                                        <li>Öz bakım ve günlük yaşam becerilerinin adım adım öğretim gerektirmesi.</li>
+                                        <li>Düzenli tekrar ve olumlu pekiştirme ile kalıcı beceri kazanma.</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-1.5"><i class="ph-fill ph-check-circle text-emerald-700"></i> Evde Neler Yapılabilir & Etkinlikler</h4>
+                                    <ul class="space-y-1.5 list-disc list-inside">
+                                        <li><strong>Beceriyi Küçük Adımlara Bölün:</strong> El yıkama, giyinme gibi becerileri küçük basamaklarla model olarak öğretin.</li>
+                                        <li><strong>Fırsat Verin:</strong> Çocuğun kendi başına yapabileceği işleri onun yerine yapmayın, sabırla bekleyin.</li>
+                                        <li><strong>Günlük Yaşamla Birleştirin:</strong> Sayıları mutfakta meyve sayarak, renkleri çamaşır katlarken çalışın.</li>
+                                        <li><strong>Hemen Pekiştirin:</strong> Küçük başarıları bile anında samimi bir övgüyle ödüllendirin.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- 4. SEKME: EĞİTİCİ OYUNLAR MERKEZİ                       -->
+        <!-- ======================================================= -->
+        <section id="tab-games" class="tab-panel py-12 sm:py-16 bg-slate-50">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold mb-3">
+                        <i class="ph-fill ph-game-controller"></i> Zihin & Otizm Dostu • Sesli & Kademeli
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Eğitici Oyunlar Merkezi</h2>
+                    <p class="mt-2 text-slate-600 text-sm sm:text-base">Kolaydan zora ilerleyen, yüksek kontrastlı ve sesli okuma destekli oyunlar. Doğru yaptıkça seviye otomatik zorlaşır (2 → 3 → 4 seçenek).</p>
+                </div>
+
+                <!-- Ana Kategori Kartları -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-5" id="game-main-cats">
+                    <button onclick="selectMainCategory('kavram')" data-main="kavram" class="main-cat-btn text-left p-4 rounded-2xl border-2 border-teal-600 bg-teal-700 text-white shadow-md transition-all">
+                        <i class="ph-fill ph-shapes text-2xl mb-1.5 block"></i>
+                        <span class="block font-extrabold text-sm">1. Kavram Öğretimi</span>
+                        <span class="block text-[11px] text-teal-100 mt-0.5">Renk, Şekil, Boyut</span>
+                    </button>
+                    <button onclick="selectMainCategory('zihin')" data-main="zihin" class="main-cat-btn text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-slate-800 hover:border-teal-300 shadow-sm transition-all">
+                        <i class="ph-fill ph-brain text-2xl mb-1.5 text-teal-600 block"></i>
+                        <span class="block font-extrabold text-sm">2. Zihin & Dikkat</span>
+                        <span class="block text-[11px] text-slate-500 mt-0.5">Eşini Bul, Hangisi Farklı?</span>
+                    </button>
+                    <button onclick="selectMainCategory('okuma')" data-main="okuma" class="main-cat-btn text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-slate-800 hover:border-teal-300 shadow-sm transition-all">
+                        <i class="ph-fill ph-book-open-text text-2xl mb-1.5 text-teal-600 block"></i>
+                        <span class="block font-extrabold text-sm">3. Okuma & Dil</span>
+                        <span class="block text-[11px] text-slate-500 mt-0.5">Hikaye, Eş & Zıt Anlam</span>
+                    </button>
+                    <button onclick="selectMainCategory('matematik')" data-main="matematik" class="main-cat-btn text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-slate-800 hover:border-teal-300 shadow-sm transition-all">
+                        <i class="ph-fill ph-calculator text-2xl mb-1.5 text-teal-600 block"></i>
+                        <span class="block font-extrabold text-sm">4. Matematik & Kültür</span>
+                        <span class="block text-[11px] text-slate-500 mt-0.5">Ritmik, İşlem, Meslekler</span>
+                    </button>
+                </div>
+
+                <!-- Alt Kategori Hapları (Dinamik Doldurulur) -->
+                <div class="flex flex-wrap justify-center gap-2 mb-3" id="game-sub-cats"></div>
+
+                <!-- Kavram / Hedef Öğe Seçim Hapları (Sadece Kavram Öğretimi'nde çocuğun bilmediği kavramı seçmek için görünür) -->
+                <div id="game-target-chips" class="hidden flex-wrap justify-center items-center gap-2 mb-6 px-4 py-3 rounded-2xl bg-teal-50/70 border border-teal-200/70"></div>
+
+                <!-- Oyun Alanı Kartı -->
+                <div class="bg-white rounded-3xl border-2 border-slate-200 shadow-xl shadow-slate-200/50 overflow-hidden">
+                    <!-- Oyun Üst Barı -->
+                    <div class="bg-slate-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-bold text-slate-300 uppercase">Seviye:</span>
+                            <div class="flex bg-slate-800 p-1 rounded-xl gap-1">
+                                <button onclick="setGameLevel(1)" data-level="1" class="level-btn px-3 py-1.5 rounded-lg text-xs font-extrabold bg-teal-600 text-white transition-all">S1 (2 Seçenek)</button>
+                                <button onclick="setGameLevel(2)" data-level="2" class="level-btn px-3 py-1.5 rounded-lg text-xs font-extrabold text-slate-300 hover:text-white transition-all">S2 (3 Seçenek)</button>
+                                <button onclick="setGameLevel(3)" data-level="3" class="level-btn px-3 py-1.5 rounded-lg text-xs font-extrabold text-slate-300 hover:text-white transition-all">S3 (4 Seçenek)</button>
+                            </div>
+                            <label class="inline-flex items-center gap-1.5 text-xs text-slate-200 ml-2 cursor-pointer select-none">
+                                <input type="checkbox" id="auto-level-toggle" checked class="w-4 h-4 accent-teal-500 rounded">
+                                <span>Oto İlerleme</span>
+                            </label>
+                        </div>
+
+                        <div class="flex items-center gap-3 sm:gap-4">
+                            <button onclick="speakCurrentQuestion()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold transition-colors shadow-sm" title="Soruyu Sesli Oku">
+                                <i class="ph-fill ph-speaker-high text-base"></i> Sesli Oku
+                            </button>
+                            <div class="flex items-center gap-3 text-xs sm:text-sm font-extrabold">
+                                <span class="inline-flex items-center gap-1 text-amber-400"><i class="ph-fill ph-star text-lg"></i> <span id="game-score">0</span></span>
+                                <span class="inline-flex items-center gap-1 text-orange-400" title="Üst üste doğru"><i class="ph-fill ph-fire text-lg"></i> <span id="game-streak">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- İlerleme Çubuğu -->
+                    <div class="w-full h-2.5 bg-slate-100">
+                        <div id="game-progress-bar" class="h-full bg-gradient-to-r from-teal-500 to-emerald-500 transition-all duration-300" style="width: 10%;"></div>
+                    </div>
+
+                    <!-- Oyun Gövdesi -->
+                    <div class="p-6 sm:p-10 text-center">
+                        <!-- Hikaye Metni Kutusu (Sadece Okuduğunu Anlama'da görünür) -->
+                        <div id="game-story-box" class="hidden max-w-2xl mx-auto mb-6 p-5 sm:p-6 rounded-2xl bg-amber-50/80 border-2 border-amber-200 text-left">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold text-amber-800 uppercase tracking-wider flex items-center gap-1.5">
+                                    <i class="ph-fill ph-book-open text-base"></i> <span id="game-story-title">Kısa Hikaye</span>
+                                </span>
+                                <button onclick="speakStory()" class="text-xs font-bold text-amber-900 bg-amber-200/70 hover:bg-amber-200 px-3 py-1 rounded-lg inline-flex items-center gap-1">
+                                    <i class="ph-fill ph-speaker-high"></i> Metni Dinle
+                                </button>
+                            </div>
+                            <p id="game-story-text" class="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed"></p>
+                        </div>
+
+                        <!-- Görsel / SVG Alanı -->
+                        <div id="game-visual" class="mb-5 min-h-[84px] flex flex-wrap items-center justify-center gap-4 select-none"></div>
+
+                        <!-- Soru Metni -->
+                        <h3 id="game-question" class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-7 max-w-2xl mx-auto leading-snug"></h3>
+
+                        <!-- Seçenekler veya Hafıza Kartları -->
+                        <div id="game-options" class="grid gap-4 max-w-2xl mx-auto"></div>
+
+                        <!-- Geri Bildirim Mesajı -->
+                        <div id="game-feedback" class="mt-6 min-h-[52px] flex items-center justify-center"></div>
+
+                        <!-- Alt Kontrol -->
+                        <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-slate-600 font-semibold">
+                            <div class="flex items-center gap-4">
+                                <span id="game-progress">Soru 1</span>
+                                <span class="text-emerald-700">Doğru: <span id="game-correct-count">0</span></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button onclick="resetCurrentGame()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold transition-colors">
+                                    <i class="ph-bold ph-arrow-counter-clockwise"></i> Yeniden Başla
+                                </button>
+                                <button id="next-q-btn" onclick="nextQuestion()" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-teal-700 text-white font-bold transition-colors">
+                                    Sonraki <i class="ph-bold ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- 5. SEKME: INSTAGRAM PAYLAŞIMLARI (CAROUSEL VİTRİNİ)     -->
+        <!-- ======================================================= -->
+        <section id="tab-instagram" class="tab-panel py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-pink-600 flex items-center gap-1.5">
+                            <i class="ph-fill ph-instagram-logo text-base"></i> @ozelegitimbeyzaa
+                        </span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Instagram Eğitici Carousel Vitrini</h2>
+                        <p class="mt-2 text-slate-600">Veliler ve öğrenciler için hazırladığım eğitici gönderi serileri, bulmaca kartları ve farkındalık içerikleri.</p>
+                    </div>
+                    <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white text-sm font-bold px-6 py-3.5 rounded-2xl shadow-md transition-all shrink-0">
+                        <i class="ph-fill ph-instagram-logo text-xl"></i>
+                        <span>Tümünü Instagram'da Gör</span>
+                    </a>
+                </div>
+
+                <!-- Kaydırılabilir Carousel Vitrini -->
+                <div class="flex gap-6 overflow-x-auto pb-6 snap-x snap-mandatory hide-scrollbar">
+                    
+                    <!-- Carousel 1 -->
+                    <div class="min-w-[300px] sm:min-w-[340px] max-w-[340px] snap-start bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                        <div class="h-56 bg-gradient-to-br from-teal-700 to-teal-900 p-6 flex flex-col justify-between text-white relative">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">1 / 9 Slayt</span>
+                                <i class="ph-fill ph-images text-xl opacity-80"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-teal-200 uppercase tracking-wider mb-1">İlham Veren Hikaye</p>
+                                <h3 class="text-xl font-extrabold leading-snug">"Bu yıl pek bir şey yapmadım..." (Öğrencilerimin İlkleri)</h3>
+                            </div>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+                            <p class="text-sm text-slate-600 mb-4">İlk kez adını yazan, ilk kez göz teması kuran ve ilk kez cümle kuran öğrencilerimin unutulmaz gelişim hikayeleri.</p>
+                            <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-teal-700 hover:text-teal-900 flex items-center justify-between pt-3 border-t border-slate-100">
+                                <span>@ozelegitimbeyzaa'da Oku</span>
+                                <i class="ph-bold ph-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 2 -->
+                    <div class="min-w-[300px] sm:min-w-[340px] max-w-[340px] snap-start bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                        <div class="h-56 bg-gradient-to-br from-slate-800 to-slate-900 p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">Carousel Seri</span>
+                                <i class="ph-fill ph-device-mobile-camera text-xl opacity-80"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-amber-300 uppercase tracking-wider mb-1">Veli Bilgilendirme</p>
+                                <h3 class="text-xl font-extrabold leading-snug">Çocukların Medya Tüketimi ve Ekran Süresi Rehberi</h3>
+                            </div>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+                            <p class="text-sm text-slate-600 mb-4">Dijital çağda çocuklarımızın dikkat ve dil gelişimini korumak için sağlıklı ekran alışkanlıkları ve alternatif öneriler.</p>
+                            <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-teal-700 hover:text-teal-900 flex items-center justify-between pt-3 border-t border-slate-100">
+                                <span>@ozelegitimbeyzaa'da Oku</span>
+                                <i class="ph-bold ph-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 3 -->
+                    <div class="min-w-[300px] sm:min-w-[340px] max-w-[340px] snap-start bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                        <div class="h-56 bg-gradient-to-br from-blue-700 to-blue-900 p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">Etkinlik Kartları</span>
+                                <i class="ph-fill ph-puzzle-piece text-xl opacity-80"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-blue-200 uppercase tracking-wider mb-1">Kavram Öğretimi</p>
+                                <h3 class="text-xl font-extrabold leading-snug">Zıt Kavramlar Bulmaca ve Eşleştirme Kartları</h3>
+                            </div>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+                            <p class="text-sm text-slate-600 mb-4">Büyük-küçük, sıcak-soğuk, dolu-boş gibi temel kavramları evde oyunlaştırarak öğretmeye yarayan görsel kartlar.</p>
+                            <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-teal-700 hover:text-teal-900 flex items-center justify-between pt-3 border-t border-slate-100">
+                                <span>@ozelegitimbeyzaa'da Oku</span>
+                                <i class="ph-bold ph-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Carousel 4 -->
+                    <div class="min-w-[300px] sm:min-w-[340px] max-w-[340px] snap-start bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                        <div class="h-56 bg-gradient-to-br from-emerald-700 to-teal-800 p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">Pratik Öneriler</span>
+                                <i class="ph-fill ph-book-open-text text-xl opacity-80"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-emerald-200 uppercase tracking-wider mb-1">Disleksi & ÖÖG</p>
+                                <h3 class="text-xl font-extrabold leading-snug">Evde Okuma-Yazma Destekleyici Etkinlik Önerileri</h3>
+                            </div>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+                            <p class="text-sm text-slate-600 mb-4">Günlük materyallerle evde keyifle uygulayabileceğiniz ses farkındalığı, hece ve okuma hızı çalışmaları.</p>
+                            <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-teal-700 hover:text-teal-900 flex items-center justify-between pt-3 border-t border-slate-100">
+                                <span>@ozelegitimbeyzaa'da Oku</span>
+                                <i class="ph-bold ph-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- 6. SEKME: ÖZEL DERS TALEBİ / İLETİŞİM                   -->
+        <!-- ======================================================= -->
+        <section id="tab-contact" class="tab-panel py-16 bg-slate-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                    <!-- Sol Bilgi -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-teal-700">İletişim</span>
+                            <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Eğitim ve Destek Talebi</h2>
+                            <p class="mt-3 text-slate-600 leading-relaxed">
+                                İstanbul'da yüz yüze veya Türkiye geneli ve yurt dışı için online özel eğitim desteği, bireysel değerlendirme ve ön görüşme planlamak için formu doldurabilirsiniz.
+                            </p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <a href="mailto:beyzatezcan.egt@gmail.com" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-teal-300 transition-all shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl">
+                                    <i class="ph-fill ph-envelope-simple"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold text-slate-500">E-posta</p>
+                                    <p class="text-sm font-bold text-slate-900">beyzatezcan.egt@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-pink-300 transition-all shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center text-xl">
+                                    <i class="ph-fill ph-instagram-logo"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold text-slate-500">Instagram</p>
+                                    <p class="text-sm font-bold text-slate-900">@ozelegitimbeyzaa</p>
+                                </div>
+                            </a>
+
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center text-xl">
+                                    <i class="ph-fill ph-map-pin"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold text-slate-500">Konum</p>
+                                    <p class="text-sm font-bold text-slate-900">İstanbul (Yüz Yüze) & Online Eğitim</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sağ Form -->
+                    <div class="lg:col-span-7">
+                        <div class="bg-white rounded-3xl p-7 sm:p-9 border border-slate-200 shadow-md">
+                            <form id="contact-form" class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1.5" for="parent-name">Veli Adı Soyadı *</label>
+                                        <input id="parent-name" type="text" required placeholder="Adınız Soyadınız" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1.5" for="contact-info">Telefon veya E-posta *</label>
+                                        <input id="contact-info" type="text" required placeholder="05xx xxx xx xx / ornek@mail.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm transition-all">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1.5" for="edu-type">Eğitim Tercihi *</label>
+                                        <select id="edu-type" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm bg-white transition-all">
+                                            <option value="İstanbul Yüz Yüze">İstanbul Yüz Yüze</option>
+                                            <option value="Online Eğitim">Online Eğitim</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-700 mb-1.5" for="student-age">Öğrenci Yaşı (İsteğe Bağlı)</label>
+                                        <input id="student-age" type="text" placeholder="Örn: 7" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm transition-all">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1.5" for="support-area">Destek İstenen Alan</label>
+                                    <select id="support-area" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm bg-white transition-all">
+                                        <option value="Otizm Spektrum Bozukluğu">Otizm Spektrum Bozukluğu</option>
+                                        <option value="Özel Öğrenme Güçlüğü / Disleksi">Özel Öğrenme Güçlüğü / Disleksi</option>
+                                        <option value="DEHB">DEHB (Dikkat Eksikliği ve Hiperaktivite)</option>
+                                        <option value="Zihin Yetersizliği">Zihin Yetersizliği</option>
+                                        <option value="Diğer">Diğer</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 mb-1.5" for="message">Mesajınız</label>
+                                    <textarea id="message" rows="4" placeholder="Kısaca ihtiyaçlarınızdan ve uygun olduğunuz zamanlardan bahsedebilirsiniz..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-teal-600 focus:ring-2 focus:ring-teal-100 outline-none text-sm transition-all"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full bg-teal-700 hover:bg-teal-800 text-white font-bold py-4 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                                    <i class="ph-bold ph-paper-plane-tilt text-lg"></i>
+                                    <span>Eğitim ve Destek Talebini Gönder</span>
+                                </button>
+                            </form>
+
+                            <!-- Form Başarı Mesajı -->
+                            <div id="form-success" class="hidden mt-6 p-6 rounded-2xl bg-teal-50 border border-teal-200 text-center space-y-4">
+                                <div class="w-12 h-12 rounded-full bg-teal-600 text-white flex items-center justify-center mx-auto text-2xl">
+                                    <i class="ph-bold ph-check"></i>
+                                </div>
+                                <h3 class="text-lg font-extrabold text-slate-900">Talebiniz Hazırlandı!</h3>
+                                <p class="text-sm text-slate-600">Bilgilerinizi doğrudan e-posta olarak gönderebilir veya Instagram DM üzerinden ulaşabilirsiniz.</p>
+                                <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                                    <a id="mailto-dynamic" href="mailto:beyzatezcan.egt@gmail.com" class="inline-flex items-center justify-center gap-2 bg-slate-900 text-white text-sm font-bold px-5 py-3 rounded-xl hover:bg-teal-700 transition-colors">
+                                        <i class="ph-fill ph-envelope-simple"></i> E-posta ile Gönder
+                                    </a>
+                                    <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white border border-slate-200 text-slate-800 text-sm font-bold px-5 py-3 rounded-xl hover:bg-slate-50 transition-colors">
+                                        <i class="ph-fill ph-instagram-logo text-pink-600"></i> Instagram DM
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="bg-slate-900 text-slate-300 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <div class="text-center sm:text-left">
+                <p class="font-extrabold text-white text-base">Beyza Tezcan — Özel Eğitim Öğretmeni</p>
+                <p class="text-xs text-slate-400 mt-1">İstanbul</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-semibold">
+                <a href="mailto:beyzatezcan.egt@gmail.com" class="hover:text-teal-400 flex items-center gap-1.5 transition-colors">
+                    <i class="ph-fill ph-envelope-simple text-base text-teal-400"></i> beyzatezcan.egt@gmail.com
+                </a>
+                <a href="https://www.instagram.com/ozelegitimbeyzaa/" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 flex items-center gap-1.5 transition-colors">
+                    <i class="ph-fill ph-instagram-logo text-base text-pink-400"></i> @ozelegitimbeyzaa
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ==========================================
+        // 1. ANA SEKME GEÇİŞLERİ & MOBİL MENÜ
+        // ==========================================
+        function switchMainTab(tabId) {
+            document.querySelectorAll('.tab-panel').forEach(panel => {
+                panel.classList.remove('active');
+            });
+            const targetPanel = document.getElementById(`tab-${tabId}`);
+            if (targetPanel) {
+                targetPanel.classList.add('active');
+            }
+
+            document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+                if (btn.dataset.tab === tabId) {
+                    btn.className = 'nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-white text-teal-700 shadow-sm flex items-center gap-1.5';
+                } else {
+                    btn.className = 'nav-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1.5';
+                }
+            });
+
+            document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+                if (btn.dataset.tab === 'contact') return;
+                if (btn.dataset.tab === tabId) {
+                    btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-teal-50 text-teal-700 flex items-center gap-2';
+                } else {
+                    btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2';
+                }
+            });
+
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        document.querySelectorAll('.nav-tab-btn, .mobile-nav-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (btn.dataset.tab) {
+                    switchMainTab(btn.dataset.tab);
+                }
+            });
+        });
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.toggle('hidden');
+            });
+        }
+
+        // ==========================================
+        // 2. VELİ REHBERİ AKORDEON
+        // ==========================================
+        document.querySelectorAll('.accordion-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.accordion-item');
+                if (item) {
+                    item.classList.toggle('open');
+                }
+            });
+        });
+
+        // ==========================================
+        // 3. EĞİTİCİ OYUNLAR MERKEZİ
+        // ==========================================
+        function svgColorBox(color, label = '') {
+            return `<svg width="96" height="96" viewBox="0 0 96 96" aria-label="${label || color}">
+                <rect x="8" y="8" width="80" height="80" rx="18" fill="${color}" stroke="#0F172A" stroke-width="4"/>
+            </svg>`;
+        }
+
+        function svgShape(type, color = '#0D9488', size = 96) {
+            if (type === 'daire') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><circle cx="48" cy="48" r="38" fill="${color}" stroke="#0F172A" stroke-width="4"/></svg>`;
+            }
+            if (type === 'kare') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><rect x="14" y="14" width="68" height="68" rx="8" fill="${color}" stroke="#0F172A" stroke-width="4"/></svg>`;
+            }
+            if (type === 'ucgen') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><polygon points="48,12 86,82 10,82" fill="${color}" stroke="#0F172A" stroke-width="4" stroke-linejoin="round"/></svg>`;
+            }
+            if (type === 'dikdortgen') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><rect x="8" y="24" width="80" height="48" rx="8" fill="${color}" stroke="#0F172A" stroke-width="4"/></svg>`;
+            }
+            if (type === 'yildiz') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><polygon points="48,10 59,35 86,38 66,57 71,84 48,70 25,84 30,57 10,38 37,35" fill="${color}" stroke="#0F172A" stroke-width="4" stroke-linejoin="round"/></svg>`;
+            }
+            if (type === 'kalp') {
+                return `<svg width="${size}" height="${size}" viewBox="0 0 96 96"><path d="M48 82C48 82 12 58 12 34C12 21 22 12 34 12C41 12 45 16 48 21C51 16 55 12 62 12C74 12 84 21 84 34C84 58 48 82 48 82Z" fill="${color}" stroke="#0F172A" stroke-width="4" stroke-linejoin="round"/></svg>`;
+            }
+            return '';
+        }
+
+        const subCategories = {
+            kavram: [
+                { id: 'renk', label: 'Renkler' },
+                { id: 'sekil', label: 'Şekiller' },
+                { id: 'boyut', label: 'Boyut & Karşılaştırma' },
+                { id: 'meyve', label: 'Meyve İsimleri' }
+            ],
+            zihin: [
+                { id: 'memory', label: 'Eşini Bulma (Hafıza)' },
+                { id: 'farkli', label: 'Hangisi Farklı?' }
+            ],
+            okuma: [
+                { id: 'anetil', label: 'ANETİL ile Öğretim' },
+                { id: 'basara', label: 'BAŞARA ile Okuma' },
+                { id: 'disleksi_harf', label: 'Disleksi: Karıştırılan Harfler' },
+                { id: 'disleksi_eksik', label: 'Disleksi: Eksik Yazma' },
+                { id: 'hikaye', label: 'Okuduğunu Anlama' },
+                { id: 'anlam', label: 'Eş & Zıt Anlam' }
+            ],
+            matematik: [
+                { id: 'ritmik', label: 'Ritmik Sayma' },
+                { id: 'islem', label: 'Toplama & Çıkarma' },
+                { id: 'meslekler', label: 'Meslekler' }
+            ]
+        };
+
+        const conceptTargets = {
+            renk: [
+                { id: 'tumu', label: 'Tüm Renkler' },
+                { id: 'Kırmızı', label: 'Kırmızı' },
+                { id: 'Mavi', label: 'Mavi' },
+                { id: 'Sarı', label: 'Sarı' },
+                { id: 'Yeşil', label: 'Yeşil' },
+                { id: 'Turuncu', label: 'Turuncu' },
+                { id: 'Mor', label: 'Mor' },
+                { id: 'Pembe', label: 'Pembe' },
+                { id: 'Siyah', label: 'Siyah' },
+                { id: 'Beyaz', label: 'Beyaz' },
+                { id: 'Kahverengi', label: 'Kahverengi' }
+            ],
+            sekil: [
+                { id: 'tumu', label: 'Tüm Şekiller' },
+                { id: 'Daire', label: 'Daire' },
+                { id: 'Kare', label: 'Kare' },
+                { id: 'Üçgen', label: 'Üçgen' },
+                { id: 'Dikdörtgen', label: 'Dikdörtgen' },
+                { id: 'Yıldız', label: 'Yıldız' },
+                { id: 'Kalp', label: 'Kalp' }
+            ],
+            boyut: [
+                { id: 'tumu', label: 'Tümü' },
+                { id: 'Uzun', label: 'Uzun' },
+                { id: 'Kısa', label: 'Kısa' },
+                { id: 'Büyük', label: 'Büyük' },
+                { id: 'Küçük', label: 'Küçük' },
+                { id: 'Dolu', label: 'Dolu' },
+                { id: 'Boş', label: 'Boş' },
+                { id: 'Çok', label: 'Çok / Az' },
+                { id: 'Ağır', label: 'Ağır / Hafif' },
+                { id: 'İnce', label: 'İnce / Kalın' }
+            ],
+            meyve: [
+                { id: 'tumu', label: 'Tüm Meyveler' },
+                { id: 'Elma', label: 'Elma' },
+                { id: 'Muz', label: 'Muz' },
+                { id: 'Çilek', label: 'Çilek' },
+                { id: 'Portakal', label: 'Portakal' },
+                { id: 'Üzüm', label: 'Üzüm' },
+                { id: 'Karpuz', label: 'Karpuz' },
+                { id: 'Armut', label: 'Armut' }
+            ]
+        };
+
+        const quizBank = {
+            renk: [
+                { target: 'Kırmızı', q: 'Bu hangi renk?', visual: svgColorBox('#EF4444'), answer: 'Kırmızı', distractors: ['Mavi', 'Yeşil', 'Sarı'] },
+                { target: 'Kırmızı', q: 'Kırmızı olanı göster.', isVisualOptions: true, visual: '', answer: 'Kırmızı', distractors: ['Mavi', 'Sarı', 'Yeşil'],
+                  optionVisuals: { 'Kırmızı': svgColorBox('#EF4444'), 'Mavi': svgColorBox('#2563EB'), 'Sarı': svgColorBox('#FACC15'), 'Yeşil': svgColorBox('#16A34A') }
+                },
+                { target: 'Mavi', q: 'Bu hangi renk?', visual: svgColorBox('#2563EB'), answer: 'Mavi', distractors: ['Kırmızı', 'Turuncu', 'Mor'] },
+                { target: 'Mavi', q: 'Aynısını bul: Mavi', isVisualOptions: true, visual: svgColorBox('#2563EB', 'Mavi'), answer: 'Mavi', distractors: ['Kırmızı', 'Yeşil', 'Mor'],
+                  optionVisuals: { 'Mavi': svgColorBox('#2563EB'), 'Kırmızı': svgColorBox('#EF4444'), 'Yeşil': svgColorBox('#16A34A'), 'Mor': svgColorBox('#9333EA') }
+                },
+                { target: 'Sarı', q: 'Bu hangi renk?', visual: svgColorBox('#FACC15'), answer: 'Sarı', distractors: ['Siyah', 'Mavi', 'Kahverengi'] },
+                { target: 'Yeşil', q: 'Bu hangi renk?', visual: svgColorBox('#16A34A'), answer: 'Yeşil', distractors: ['Pembe', 'Kırmızı', 'Beyaz'] },
+                { target: 'Sarı', q: 'Bu sarı mı?', visual: svgColorBox('#FACC15'), answer: 'Evet', distractors: ['Hayır', 'Bilmiyorum', 'Farklı'] },
+                { target: 'Kırmızı', q: 'Bu mavi mi?', visual: svgColorBox('#EF4444'), answer: 'Hayır', distractors: ['Evet', 'Aynı', 'Mavi'] },
+                { target: 'Turuncu', q: 'Bu hangi renk?', visual: svgColorBox('#F97316'), answer: 'Turuncu', distractors: ['Mavi', 'Mor', 'Yeşil'] },
+                { target: 'Mor', q: 'Bu hangi renk?', visual: svgColorBox('#9333EA'), answer: 'Mor', distractors: ['Sarı', 'Kırmızı', 'Yeşil'] },
+                { target: 'Pembe', q: 'Bu hangi renk?', visual: svgColorBox('#EC4899'), answer: 'Pembe', distractors: ['Siyah', 'Kahverengi', 'Mavi'] },
+                { target: 'Siyah', q: 'Bu hangi renk?', visual: svgColorBox('#0F172A'), answer: 'Siyah', distractors: ['Beyaz', 'Sarı', 'Turuncu'] },
+                { target: 'Beyaz', q: 'Bu hangi renk?', visual: svgColorBox('#FFFFFF'), answer: 'Beyaz', distractors: ['Siyah', 'Mor', 'Yeşil'] },
+                { target: 'Kahverengi', q: 'Bu hangi renk?', visual: svgColorBox('#92400E'), answer: 'Kahverengi', distractors: ['Pembe', 'Mavi', 'Sarı'] },
+                { target: 'Sarı', q: 'Güneş ve limon hangi renk?', visual: '<span class="text-6xl">☀️ 🍋</span>', answer: 'Sarı', distractors: ['Mavi', 'Mor', 'Siyah'] },
+                { target: 'Yeşil', q: 'Çimenler hangi renk?', visual: '<span class="text-6xl">🌿 🍀</span>', answer: 'Yeşil', distractors: ['Kırmızı', 'Pembe', 'Turuncu'] }
+            ],
+            sekil: [
+                { target: 'Daire', q: 'Bu hangi şekil?', visual: svgShape('daire', '#0D9488'), answer: 'Daire', distractors: ['Kare', 'Üçgen', 'Yıldız'] },
+                { target: 'Daire', q: 'Daire olanı göster.', isVisualOptions: true, visual: '', answer: 'Daire', distractors: ['Kare', 'Üçgen', 'Yıldız'],
+                  optionVisuals: { 'Daire': svgShape('daire', '#0D9488', 76), 'Kare': svgShape('kare', '#2563EB', 76), 'Üçgen': svgShape('ucgen', '#F59E0B', 76), 'Yıldız': svgShape('yildiz', '#FACC15', 76) }
+                },
+                { target: 'Kare', q: 'Bu hangi şekil?', visual: svgShape('kare', '#2563EB'), answer: 'Kare', distractors: ['Daire', 'Kalp', 'Üçgen'] },
+                { target: 'Üçgen', q: 'Aynısını bul: Üçgen', isVisualOptions: true, visual: svgShape('ucgen', '#F59E0B', 84), answer: 'Üçgen', distractors: ['Kare', 'Daire', 'Dikdörtgen'],
+                  optionVisuals: { 'Üçgen': svgShape('ucgen', '#F59E0B', 76), 'Kare': svgShape('kare', '#2563EB', 76), 'Daire': svgShape('daire', '#0D9488', 76), 'Dikdörtgen': svgShape('dikdortgen', '#8B5CF6', 76) }
+                },
+                { target: 'Üçgen', q: 'Bu hangi şekil?', visual: svgShape('ucgen', '#F59E0B'), answer: 'Üçgen', distractors: ['Kare', 'Daire', 'Dikdörtgen'] },
+                { target: 'Dikdörtgen', q: 'Bu hangi şekil?', visual: svgShape('dikdortgen', '#8B5CF6'), answer: 'Dikdörtgen', distractors: ['Üçgen', 'Yıldız', 'Daire'] },
+                { target: 'Kare', q: 'Bu kare mi?', visual: svgShape('kare', '#2563EB'), answer: 'Evet', distractors: ['Hayır', 'Üçgen', 'Daire'] },
+                { target: 'Daire', q: 'Bu daire mi?', visual: svgShape('ucgen', '#F59E0B'), answer: 'Hayır', distractors: ['Evet', 'Yuvarlak', 'Aynı'] },
+                { target: 'Yıldız', q: 'Bu hangi şekil?', visual: svgShape('yildiz', '#FACC15'), answer: 'Yıldız', distractors: ['Kalp', 'Kare', 'Üçgen'] },
+                { target: 'Kalp', q: 'Bu hangi şekil?', visual: svgShape('kalp', '#EF4444'), answer: 'Kalp', distractors: ['Daire', 'Yıldız', 'Kare'] },
+                { target: 'Üçgen', q: 'Hangisinin 3 köşesi var?', visual: '<span class="text-5xl">🔺</span>', answer: 'Üçgen', distractors: ['Daire', 'Kare', 'Dikdörtgen'] },
+                { target: 'Daire', q: 'Hangisi yuvarlaktır?', visual: '<span class="text-5xl">⚽ 🪙</span>', answer: 'Daire', distractors: ['Kare', 'Üçgen', 'Yıldız'] }
+            ],
+            boyut: [
+                { target: 'Uzun', q: 'UZUN olanı göster.', isVisualOptions: true, visual: '', answer: 'Uzun', distractors: ['Kısa', 'Çok Kısa', 'En Kısa'],
+                  optionVisuals: {
+                    'Uzun': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="4" y="8" width="124" height="16" rx="4" fill="#0D9488" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'Kısa': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="34" y="8" width="66" height="16" rx="4" fill="#F59E0B" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'Çok Kısa': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="48" y="8" width="42" height="16" rx="4" fill="#3B82F6" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'En Kısa': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="56" y="8" width="26" height="16" rx="4" fill="#EC4899" stroke="#0F172A" stroke-width="2"/></svg>`
+                  }
+                },
+                { target: 'Kısa', q: 'KISA olanı göster.', isVisualOptions: true, visual: '', answer: 'Kısa', distractors: ['Uzun', 'Daha Uzun', 'En Uzun'],
+                  optionVisuals: {
+                    'Kısa': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="50" y="8" width="38" height="16" rx="4" fill="#EF4444" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'Uzun': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="18" y="8" width="102" height="16" rx="4" fill="#2563EB" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'Daha Uzun': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="10" y="8" width="118" height="16" rx="4" fill="#16A34A" stroke="#0F172A" stroke-width="2"/></svg>`,
+                    'En Uzun': `<svg width="140" height="32" viewBox="0 0 140 32"><rect x="2" y="8" width="136" height="16" rx="4" fill="#9333EA" stroke="#0F172A" stroke-width="2"/></svg>`
+                  }
+                },
+                { target: 'Büyük', q: 'BÜYÜK olanı göster.', isVisualOptions: true, visual: '', answer: 'Büyük', distractors: ['Küçük', 'Minik', 'Çok Küçük'],
+                  optionVisuals: {
+                    'Büyük': `<svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" fill="#0D9488" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Küçük': `<svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="20" fill="#F59E0B" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Minik': `<svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="14" fill="#3B82F6" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Çok Küçük': `<svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="9" fill="#EC4899" stroke="#0F172A" stroke-width="3"/></svg>`
+                  }
+                },
+                { target: 'Küçük', q: 'KÜÇÜK olanı göster.', isVisualOptions: true, visual: '', answer: 'Küçük', distractors: ['Büyük', 'Daha Büyük', 'Dev'],
+                  optionVisuals: {
+                    'Küçük': `<svg width="90" height="90" viewBox="0 0 90 90"><rect x="33" y="33" width="24" height="24" rx="4" fill="#F97316" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Büyük': `<svg width="90" height="90" viewBox="0 0 90 90"><rect x="18" y="18" width="54" height="54" rx="6" fill="#0D9488" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Daha Büyük': `<svg width="90" height="90" viewBox="0 0 90 90"><rect x="10" y="10" width="70" height="70" rx="6" fill="#2563EB" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Dev': `<svg width="90" height="90" viewBox="0 0 90 90"><rect x="4" y="4" width="82" height="82" rx="8" fill="#9333EA" stroke="#0F172A" stroke-width="3"/></svg>`
+                  }
+                },
+                { target: 'Dolu', q: 'DOLU olanı göster.', isVisualOptions: true, visual: '', answer: 'Dolu', distractors: ['Boş', 'Yarım', 'Az'],
+                  optionVisuals: {
+                    'Dolu': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Boş': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Yarım': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="12" y="44" width="46" height="32" rx="3" fill="#38BDF8"/></svg>`,
+                    'Az': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="12" y="62" width="46" height="14" rx="2" fill="#38BDF8"/></svg>`
+                  }
+                },
+                { target: 'Çok', q: 'Hangisi ÇOK?', isVisualOptions: true, visual: '', answer: 'Çok', distractors: ['Az', 'Bir Tane', 'Hiç'],
+                  optionVisuals: { 'Çok': `<span class="text-2xl">🍎🍎🍎🍎🍎</span>`, 'Az': `<span class="text-2xl">🍎🍎</span>`, 'Bir Tane': `<span class="text-2xl">🍎</span>`, 'Hiç': `<span class="text-2xl">🍽️</span>` }
+                },
+                { target: 'Ağır', q: 'Hangisi AĞIR?', visual: '<span class="text-6xl">🪨  🪶</span>', answer: 'Taş', distractors: ['Tüy', 'Balon', 'Kağıt'] },
+                { target: 'Ağır', q: 'Hangisi HAFİF?', visual: '<span class="text-6xl">🎈  🚗</span>', answer: 'Balon', distractors: ['Araba', 'Taş', 'Kamyon'] },
+                { target: 'İnce', q: 'İNCE olanı göster.', isVisualOptions: true, visual: '', answer: 'İnce', distractors: ['Kalın', 'Çok Kalın', 'Geniş'],
+                  optionVisuals: {
+                    'İnce': `<svg width="130" height="40" viewBox="0 0 130 40"><line x1="10" y1="20" x2="120" y2="20" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/></svg>`,
+                    'Kalın': `<svg width="130" height="40" viewBox="0 0 130 40"><line x1="10" y1="20" x2="120" y2="20" stroke="#0D9488" stroke-width="14" stroke-linecap="round"/></svg>`,
+                    'Çok Kalın': `<svg width="130" height="40" viewBox="0 0 130 40"><line x1="10" y1="20" x2="120" y2="20" stroke="#2563EB" stroke-width="24" stroke-linecap="round"/></svg>`,
+                    'Geniş': `<svg width="130" height="40" viewBox="0 0 130 40"><line x1="10" y1="20" x2="120" y2="20" stroke="#9333EA" stroke-width="32" stroke-linecap="round"/></svg>`
+                  }
+                },
+                { target: 'Boş', q: 'BOŞ olanı göster.', isVisualOptions: true, visual: '', answer: 'Boş', distractors: ['Dolu', 'Yarım', 'Çok'],
+                  optionVisuals: {
+                    'Boş': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Dolu': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/></svg>`,
+                    'Yarım': `<svg width="70" height="84" viewBox="0 0 70 84"><rect x="10" y="10" width="50" height="68" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/><rect x="12" y="44" width="46" height="32" rx="3" fill="#38BDF8"/></svg>`,
+                    'Çok': `<span class="text-2xl">🍎🍎🍎🍎</span>`
+                  }
+                }
+            ],
+            meyve: [
+                { target: 'Elma', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍎</span>', answer: 'Elma', distractors: ['Muz', 'Portakal', 'Üzüm'] },
+                { target: 'Elma', q: 'Elma olanı göster.', isVisualOptions: true, visual: '', answer: 'Elma', distractors: ['Muz', 'Çilek', 'Armut'],
+                  optionVisuals: { 'Elma': '<span class="text-6xl">🍎</span>', 'Muz': '<span class="text-6xl">🍌</span>', 'Çilek': '<span class="text-6xl">🍓</span>', 'Armut': '<span class="text-6xl">🍐</span>' }
+                },
+                { target: 'Muz', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍌</span>', answer: 'Muz', distractors: ['Elma', 'Karpuz', 'Çilek'] },
+                { target: 'Çilek', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍓</span>', answer: 'Çilek', distractors: ['Üzüm', 'Armut', 'Portakal'] },
+                { target: 'Portakal', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍊</span>', answer: 'Portakal', distractors: ['Elma', 'Muz', 'Karpuz'] },
+                { target: 'Üzüm', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍇</span>', answer: 'Üzüm', distractors: ['Çilek', 'Armut', 'Elma'] },
+                { target: 'Karpuz', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍉</span>', answer: 'Karpuz', distractors: ['Portakal', 'Muz', 'Üzüm'] },
+                { target: 'Armut', q: 'Bu hangi meyve?', visual: '<span class="text-7xl">🍐</span>', answer: 'Armut', distractors: ['Elma', 'Çilek', 'Muz'] }
+            ],
+            anetil: [
+                { q: 'ANETİL Ses Çalışması: "el" + "a" birleşince ne olur?', visual: '<span class="text-4xl font-extrabold text-teal-700 bg-teal-50 px-5 py-3 rounded-2xl border-2 border-teal-200">el + a = ?</span>', answer: 'ela', distractors: ['ala', 'lale', 'ale'] },
+                { q: 'ANETİL Hece Birleştirme: "la" + "le" ne okunur?', visual: '<span class="text-4xl font-extrabold text-teal-700 bg-teal-50 px-5 py-3 rounded-2xl border-2 border-teal-200">la + le = ?</span>', answer: 'lale', distractors: ['elek', 'alan', 'nane'] },
+                { q: 'ANETİL Ses Farkındalığı: Hangisi "a" sesiyle başlar?', visual: '<span class="text-5xl">🔤</span>', answer: 'at 🐴', distractors: ['el ✋', 'nar 🍎', 'top ⚽'] },
+                { q: 'ANETİL Kelime Okuma: "na" + "ne" hangisidir?', visual: '<span class="text-4xl font-extrabold text-teal-700 bg-teal-50 px-5 py-3 rounded-2xl border-2 border-teal-200">na + ne</span>', answer: 'nane', distractors: ['anne', 'tane', 'lale'] },
+                { q: 'ANETİL İlk Hece: "at" + "a" birleşince ne olur?', visual: '<span class="text-4xl font-extrabold text-teal-700 bg-teal-50 px-5 py-3 rounded-2xl border-2 border-teal-200">at + a = ?</span>', answer: 'ata', distractors: ['ala', 'ete', 'iti'] },
+                { q: 'ANETİL Hece Birleştirme: "il" + "e" ne okunur?', visual: '<span class="text-4xl font-extrabold text-teal-700 bg-teal-50 px-5 py-3 rounded-2xl border-2 border-teal-200">il + e = ?</span>', answer: 'ile', distractors: ['eli', 'ali', 'ala'] }
+            ],
+            basara: [
+                { storyTitle: 'BAŞARA Akıcı Okuma 1', story: 'Ela lale al. Ela iki tane lale al. Ali de nane al.', q: 'Ela ne aldı?', visual: '<span class="text-5xl">🌷</span>', answer: 'Lale', distractors: ['Nane', 'Elma', 'Kitap'] },
+                { q: 'BAŞARA Hece Farkındalığı: "ka-lem" kelimesi kaç hecelidir?', visual: '<span class="text-5xl">✏️</span>', answer: '2 hece', distractors: ['1 hece', '3 hece', '4 hece'] },
+                { q: 'BAŞARA Hece Farkındalığı: "o-kul-da" kelimesi kaç hecelidir?', visual: '<span class="text-5xl">🏫</span>', answer: '3 hece', distractors: ['2 hece', '4 hece', '1 hece'] },
+                { storyTitle: 'BAŞARA Akıcı Okuma 2', story: 'Mert parka gitti. Parkta mavi kaydıraktan kaydı. Çok mutlu oldu.', q: 'Mert parkta hangi renk kaydıraktan kaydı?', visual: '<span class="text-5xl">🛝</span>', answer: 'Mavi', distractors: ['Kırmızı', 'Sarı', 'Yeşil'] },
+                { q: 'BAŞARA İlk Ses: "balık" kelimesi hangi sesle başlar?', visual: '<span class="text-5xl">🐟</span>', answer: 'b', distractors: ['d', 'p', 'm'] }
+            ],
+            disleksi_harf: [
+                { q: 'Karıştırılan Harfler (b / d): Doğru yazılan kelime hangisidir?', visual: '<span class="text-6xl">🐟</span>', answer: 'balık', distractors: ['dalık', 'palık', 'malık'] },
+                { q: 'Karıştırılan Harfler (b / d): Doğru yazılan kelime hangisidir?', visual: '<span class="text-6xl">🌳</span>', answer: 'dal', distractors: ['bal', 'pal', 'nal'] },
+                { q: 'Karıştırılan Harfler (p / b): Doğru yazılan kelime hangisidir?', visual: '<span class="text-6xl">🎈</span>', answer: 'balon', distractors: ['palon', 'dalon', 'nalon'] },
+                { q: 'Karıştırılan Harfler (m / n): Doğru yazılan kelime hangisidir?', visual: '<span class="text-6xl">🪑</span>', answer: 'masa', distractors: ['nasa', 'pasa', 'basa'] },
+                { q: 'Karıştırılan Harfler (b / d): "dede" kelimesinin ilk harfi hangisidir?', visual: '<span class="text-6xl">👴</span>', answer: 'd', distractors: ['b', 'p', 'q'] },
+                { q: 'Karıştırılan Harfler (p / q / b): "portakal" hangi harfle başlar?', visual: '<span class="text-6xl">🍊</span>', answer: 'p', distractors: ['b', 'd', 'q'] }
+            ],
+            disleksi_eksik: [
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">🍎</span> <span class="text-4xl font-extrabold tracking-widest ml-3">e l _ a</span>', answer: 'm', distractors: ['n', 'b', 'd'] },
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">🐱</span> <span class="text-4xl font-extrabold tracking-widest ml-3">k _ d i</span>', answer: 'e', distractors: ['a', 'o', 'u'] },
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">⚽</span> <span class="text-4xl font-extrabold tracking-widest ml-3">t _ p</span>', answer: 'o', distractors: ['a', 'e', 'i'] },
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">📚</span> <span class="text-4xl font-extrabold tracking-widest ml-3">k i t _ p</span>', answer: 'a', distractors: ['e', 'o', 'i'] },
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">✏️</span> <span class="text-4xl font-extrabold tracking-widest ml-3">_ a l e m</span>', answer: 'k', distractors: ['t', 'p', 'b'] },
+                { q: 'Eksik Harf Tamamlama: Hangi harf gelmeli?', visual: '<span class="text-5xl">☀️</span> <span class="text-4xl font-extrabold tracking-widest ml-3">g ü _ e ş</span>', answer: 'n', distractors: ['m', 'r', 'l'] }
+            ],
+            farkli: [
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Meyve olmayan)', visual: '<span class="text-5xl">🍎 🍌 🍇 🚗</span>', answer: 'Araba 🚗', distractors: ['Elma 🍎', 'Muz 🍌', 'Üzüm 🍇'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Hayvan olmayan)', visual: '<span class="text-5xl">🐶 🐱 🐰 ✏️</span>', answer: 'Kalem ✏️', distractors: ['Köpek 🐶', 'Kedi 🐱', 'Tavşan 🐰'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Renk olarak)', visual: '<span class="text-5xl">🔴 🔴 🔴 🔵</span>', answer: 'Mavi 🔵', distractors: ['Kırmızı 🔴', 'Kırmızı Top', 'Kırmızı Daire'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Taşıt olmayan)', visual: '<span class="text-5xl">🚌 ✈️ 🚢 🍕</span>', answer: 'Pizza 🍕', distractors: ['Otobüs 🚌', 'Uçak ✈️', 'Gemi 🚢'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Giysi olmayan)', visual: '<span class="text-5xl">👕 👖 🧢 ⚽</span>', answer: 'Top ⚽', distractors: ['Tişört 👕', 'Pantolon 👖', 'Şapka 🧢'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Şekil olarak)', visual: '<span class="text-5xl">🟩 🟩 🟩 🔺</span>', answer: 'Üçgen 🔺', distractors: ['Kare 1', 'Kare 2', 'Kare 3'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Okul eşyası olmayan)', visual: '<span class="text-5xl">📚 ✂️ 🖍️ 🦁</span>', answer: 'Aslan 🦁', distractors: ['Kitap 📚', 'Makas ✂️', 'Boya 🖍️'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Gökyüzünde olmayan)', visual: '<span class="text-5xl">☀️ ⭐ ☁️ 🐟</span>', answer: 'Balık 🐟', distractors: ['Güneş ☀️', 'Yıldız ⭐', 'Bulut ☁️'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Sayı olmayan)', visual: '<span class="text-5xl">1️⃣ 2️⃣ 3️⃣ 🌻</span>', answer: 'Çiçek 🌻', distractors: ['1', '2', '3'] },
+                { q: 'Hangisi diğerlerinden FARKLIDIR? (Yiyecek olmayan)', visual: '<span class="text-5xl">🍞 🧀 🥚 🔨</span>', answer: 'Çekiç 🔨', distractors: ['Ekmek 🍞', 'Peynir 🧀', 'Yumurta 🥚'] }
+            ],
+            hikaye: [
+                { storyTitle: 'Ali ve Kedisi', story: 'Ali sabah erken uyandı. Bahçede minik beyaz bir kedi gördü. Kediye bir kase süt verdi.', q: 'Ali kediye ne verdi?', visual: '<span class="text-5xl">🐱 🥛</span>', answer: 'Süt', distractors: ['Su', 'Ekmek', 'Elma'] },
+                { storyTitle: "Ayşe'nin Bahçesi", story: 'Ayşe bahçesine üç tane çiçek ekti. Her gün çiçekleri suladı. Bir hafta sonra kırmızı çiçekler açtı.', q: 'Çiçekler hangi renkte açtı?', visual: '<span class="text-5xl">🌺 💧</span>', answer: 'Kırmızı', distractors: ['Mavi', 'Sarı', 'Mor'] },
+                { storyTitle: 'Top Oynayan Mert', story: 'Mert mavi topunu alıp parka gitti. Arkadaşı Ece ile paslaştılar. İkisi de çok eğlendi.', q: 'Mert topunu alıp nereye gitti?', visual: '<span class="text-5xl">⚽ 🌳</span>', answer: 'Parka', distractors: ['Okula', 'Markete', 'Evine'] },
+                { storyTitle: 'Yağmurlu Gün', story: 'Dışarıda yağmur yağıyordu. Zeynep sarı yağmurluğunu giydi. Eline şemsiyesini alıp yürüyüşe çıktı.', q: 'Zeynep eline ne aldı?', visual: '<span class="text-5xl">🌧️ ☂️</span>', answer: 'Şemsiye', distractors: ['Çanta', 'Top', 'Kitap'] },
+                { storyTitle: 'Kuş Yuvası', story: 'Ağacın dalında küçük bir kuş yuvası vardı. Yuvada iki tane minik yavru kuş uyuyordu. Anne kuş onlara yem getirdi.', q: 'Yuvada kaç tane yavru kuş vardı?', visual: '<span class="text-5xl">🪺 🐦</span>', answer: 'İki', distractors: ['Beş', 'On', 'Bir'] },
+                { storyTitle: 'Kütüphane Günü', story: 'Can cuma günü kütüphaneye gitti. Hayvanlarla ilgili resimli bir kitap seçti. Kitabı eve gelince hemen okudu.', q: 'Can kütüphaneden ne seçti?', visual: '<span class="text-5xl">📚 🦁</span>', answer: 'Resimli kitap', distractors: ['Oyuncak', 'Defter', 'Kalem'] },
+                { storyTitle: 'Deniz Kenarı', story: 'Ailesiyle denize giden Elif kumdan kale yaptı. Kalenin yanına deniz kabukları koydu. Dalgalar gelince çok güldü.', q: 'Elif kumdan ne yaptı?', visual: '<span class="text-5xl">🏖️ 🏰</span>', answer: 'Kale', distractors: ['Gemi', 'Araba', 'Ev'] },
+                { storyTitle: 'Kahvaltı Zamanı', story: 'Kerem kahvaltıda peynir, zeytin ve yumurta yedi. Yanında taze portakal suyu içti. Karnı doyunca okuluna gitti.', q: 'Kerem kahvaltıda ne içti?', visual: '<span class="text-5xl">🍊 🥤</span>', answer: 'Portakal suyu', distractors: ['Çay', 'Süt', 'Ayran'] }
+            ],
+            anlam: [
+                { q: '"Mutlu" kelimesinin ZIT anlamlısı hangisidir?', visual: '<span class="text-6xl">😊</span>', answer: 'Üzgün', distractors: ['Neşeli', 'Hızlı', 'Büyük'] },
+                { q: '"Siyah" kelimesinin ZIT anlamlısı hangisidir?', visual: '<span class="text-6xl">⚫ ⚪</span>', answer: 'Beyaz', distractors: ['Kara', 'Mavi', 'Koyu'] },
+                { q: '"Büyük" kelimesinin ZIT anlamlısı hangisidir?', visual: '<span class="text-6xl">🐘 🐭</span>', answer: 'Küçük', distractors: ['İri', 'Uzun', 'Ağır'] },
+                { q: '"Sıcak" kelimesinin ZIT anlamlısı hangisidir?', visual: '<span class="text-6xl">☀️ ❄️</span>', answer: 'Soğuk', distractors: ['Ilık', 'Yaz', 'Ateş'] },
+                { q: '"Ev" kelimesinin EŞ anlamlısı hangisidir?', visual: '<span class="text-6xl">🏠</span>', answer: 'Konut', distractors: ['Okul', 'Bahçe', 'Yol'] },
+                { q: '"Cevap" kelimesinin EŞ anlamlısı hangisidir?', visual: '<span class="text-6xl">💬</span>', answer: 'Yanıt', distractors: ['Soru', 'Kitap', 'Kalem'] },
+                { q: '"Doktor" kelimesinin EŞ anlamlısı hangisidir?', visual: '<span class="text-6xl">🩺</span>', answer: 'Hekim', distractors: ['Öğretmen', 'Pilot', 'Aşçı'] },
+                { q: '"Öğrenci" kelimesinin EŞ anlamlısı hangisidir?', visual: '<span class="text-6xl">🎒</span>', answer: 'Talebe', distractors: ['Müdür', 'Veli', 'Okul'] },
+                { q: '"Akıl" kelimesinin EŞ anlamlısı hangisidir?', visual: '<span class="text-6xl">🧠</span>', answer: 'Us', distractors: ['Göz', 'Söz', 'Yıl'] },
+                { q: '"Cömert" kelimesinin ZIT anlamlısı hangisidir?', visual: '<span class="text-6xl">🎁</span>', answer: 'Cimri', distractors: ['İyi', 'Zengin', 'Cesur'] }
+            ],
+            ritmik: [
+                { q: 'Sıradaki sayı hangisidir?  1 - 2 - 3 - ?', visual: '<span class="text-5xl">🔢</span>', answer: '4', distractors: ['5', '6', '8'] },
+                { q: 'İkişer ritmik sayma:  2 - 4 - 6 - ?', visual: '<span class="text-5xl">✌️</span>', answer: '8', distractors: ['7', '9', '10'] },
+                { q: 'İkişer ritmik sayma:  4 - 6 - ? - 10', visual: '<span class="text-5xl">⭐</span>', answer: '8', distractors: ['5', '9', '7'] },
+                { q: 'Beşer ritmik sayma:  5 - 10 - ? - 20', visual: '<span class="text-5xl">🖐️</span>', answer: '15', distractors: ['12', '18', '25'] },
+                { q: 'Beşer ritmik sayma:  10 - 15 - 20 - ?', visual: '<span class="text-5xl">🖐️🖐️</span>', answer: '25', distractors: ['30', '22', '24'] },
+                { q: 'Onar ritmik sayma:  10 - 20 - ? - 40', visual: '<span class="text-5xl">🔟</span>', answer: '30', distractors: ['25', '35', '50'] },
+                { q: 'Onar ritmik sayma:  30 - 40 - 50 - ?', visual: '<span class="text-5xl">💯</span>', answer: '60', distractors: ['70', '55', '80'] },
+                { q: 'Geriye doğru sayma:  5 - 4 - 3 - ?', visual: '<span class="text-5xl">⬇️</span>', answer: '2', distractors: ['1', '6', '4'] },
+                { q: 'İkişer ritmik sayma:  10 - 12 - 14 - ?', visual: '<span class="text-5xl">🔢</span>', answer: '16', distractors: ['15', '18', '20'] },
+                { q: 'Beşer ritmik sayma:  20 - 25 - ? - 35', visual: '<span class="text-5xl">⭐</span>', answer: '30', distractors: ['28', '32', '40'] }
+            ],
+            islem: [
+                { q: '2 elma + 1 elma kaç elma eder?', visual: '<span class="text-5xl">🍎🍎 + 🍎</span>', answer: '3', distractors: ['2', '4', '5'] },
+                { q: '3 yıldız + 2 yıldız kaç yıldız eder?', visual: '<span class="text-5xl">⭐⭐⭐ + ⭐⭐</span>', answer: '5', distractors: ['4', '6', '3'] },
+                { q: '4 balondan 1 tanesi uçarsa kaç balon kalır?', visual: '<span class="text-5xl">🎈🎈🎈🎈 − 🎈</span>', answer: '3', distractors: ['2', '4', '5'] },
+                { q: '5 çilekten 2 tanesini yersek kaç çilek kalır?', visual: '<span class="text-5xl">🍓🍓🍓🍓🍓 − 🍓🍓</span>', answer: '3', distractors: ['4', '2', '1'] },
+                { q: '4 + 4 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➕</span>', answer: '8', distractors: ['6', '7', '9'] },
+                { q: '7 + 3 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➕</span>', answer: '10', distractors: ['9', '11', '8'] },
+                { q: '9 − 3 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➖</span>', answer: '6', distractors: ['5', '7', '4'] },
+                { q: '10 − 4 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➖</span>', answer: '6', distractors: ['5', '7', '8'] },
+                { q: '8 + 6 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➕</span>', answer: '14', distractors: ['12', '13', '15'] },
+                { q: '12 − 5 işleminin sonucu kaçtır?', visual: '<span class="text-5xl">➖</span>', answer: '7', distractors: ['6', '8', '9'] }
+            ],
+            meslekler: [
+                { q: 'Hastaları muayene edip iyileştiren meslek hangisidir?', visual: '<span class="text-6xl">🩺</span>', answer: 'Doktor', distractors: ['Öğretmen', 'Aşçı', 'Pilot'] },
+                { q: 'Okulda bize yeni bilgiler öğreten kişi kimdir?', visual: '<span class="text-6xl">📚</span>', answer: 'Öğretmen', distractors: ['İtfaiyeci', 'Şoför', 'Berber'] },
+                { q: 'Yangınları söndüren cesur meslek hangisidir?', visual: '<span class="text-6xl">🚒</span>', answer: 'İtfaiyeci', distractors: ['Terzi', 'Ressam', 'Fırıncı'] },
+                { q: 'Sıcak ekmek ve poğaça yapan kişi kimdir?', visual: '<span class="text-6xl">🥖</span>', answer: 'Fırıncı', distractors: ['Diş Hekimi', 'Mimar', 'Polis'] },
+                { q: 'Hayvanların sağlığını koruyan uzman kimdir?', visual: '<span class="text-6xl">🐾</span>', answer: 'Veteriner', distractors: ['Mühendis', 'Pilot', 'Avukat'] },
+                { q: 'Binaların planını çizen meslek hangisidir?', visual: '<span class="text-6xl">📐</span>', answer: 'Mimar', distractors: ['Aşçı', 'Manav', 'Eczacı'] },
+                { q: 'Uçakları kullanan kişi kimdir?', visual: '<span class="text-6xl">✈️</span>', answer: 'Pilot', distractors: ['Kaptan', 'Şoför', 'Ressam'] },
+                { q: 'Lezzetli yemekler pişiren kişi kimdir?', visual: '<span class="text-6xl">👨‍🍳</span>', answer: 'Aşçı', distractors: ['Doktor', 'Terzi', 'Çiftçi'] },
+                { q: 'Tarlada meyve ve sebze yetiştiren kişi kimdir?', visual: '<span class="text-6xl">🚜</span>', answer: 'Çiftçi', distractors: ['Pilot', 'Polis', 'Eczacı'] },
+                { q: 'Dişlerimizi kontrol edip tedavi eden uzman kimdir?', visual: '<span class="text-6xl">🦷</span>', answer: 'Diş Hekimi', distractors: ['Fırıncı', 'Berber', 'Mimar'] }
+            ]
+        };
+
+        const memoryEmojis = ['🍎', '🐶', '⭐', '🚗', '🍌', '🐱', '🌈', '🎈'];
+
+        let activeMainCat = 'kavram';
+        let activeSubCat = 'renk';
+        let activeTarget = 'tumu';
+        let gameLevel = 1;
+        let currentQIndex = 0;
+        let score = 0;
+        let streak = 0;
+        let correctCount = 0;
+        let answered = false;
+
+        let memoryFirstCard = null;
+        let memoryLock = false;
+        let memoryMatchedPairs = 0;
+        let memoryTotalPairs = 2;
+
+        function selectMainCategory(mainId) {
+            activeMainCat = mainId;
+            document.querySelectorAll('.main-cat-btn').forEach(btn => {
+                if (btn.dataset.main === mainId) {
+                    btn.className = 'main-cat-btn text-left p-4 rounded-2xl border-2 border-teal-600 bg-teal-700 text-white shadow-md transition-all';
+                    const ic = btn.querySelector('i'); if (ic) ic.classList.remove('text-teal-600');
+                    const sp = btn.querySelector('span:last-child'); if (sp) { sp.classList.remove('text-slate-500'); sp.classList.add('text-teal-100'); }
+                } else {
+                    btn.className = 'main-cat-btn text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-slate-800 hover:border-teal-300 shadow-sm transition-all';
+                    const ic = btn.querySelector('i'); if (ic) ic.classList.add('text-teal-600');
+                    const sp = btn.querySelector('span:last-child'); if (sp) { sp.classList.add('text-slate-500'); sp.classList.remove('text-teal-100'); }
+                }
+            });
+            renderSubCategories();
+            selectSubCategory(subCategories[mainId][0].id);
+        }
+
+        function renderSubCategories() {
+            const container = document.getElementById('game-sub-cats');
+            container.innerHTML = '';
+            subCategories[activeMainCat].forEach(sub => {
+                const btn = document.createElement('button');
+                btn.dataset.sub = sub.id;
+                btn.textContent = sub.label;
+                btn.onclick = () => selectSubCategory(sub.id);
+                btn.className = 'sub-cat-btn px-4 py-2 rounded-xl text-sm font-bold border transition-all';
+                container.appendChild(btn);
+            });
+        }
+
+        function selectSubCategory(subId) {
+            activeSubCat = subId;
+            activeTarget = 'tumu';
+            currentQIndex = 0;
+            document.querySelectorAll('.sub-cat-btn').forEach(btn => {
+                if (btn.dataset.sub === subId) {
+                    btn.className = 'sub-cat-btn px-4 py-2 rounded-xl text-sm font-extrabold bg-slate-900 text-white border border-slate-900 shadow-sm transition-all';
+                } else {
+                    btn.className = 'sub-cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all';
+                }
+            });
+            renderTargetChips();
+            renderCurrentActivity();
+        }
+
+        function renderTargetChips() {
+            const container = document.getElementById('game-target-chips');
+            const targets = conceptTargets[activeSubCat];
+            if (!targets) {
+                container.classList.add('hidden');
+                container.classList.remove('flex');
+                container.innerHTML = '';
+                return;
+            }
+            container.classList.remove('hidden');
+            container.classList.add('flex');
+            container.innerHTML = '<span class="text-xs font-extrabold text-teal-800 mr-1"><i class="ph-fill ph-target"></i> Hedef Kavram Seç:</span>';
+            targets.forEach(t => {
+                const btn = document.createElement('button');
+                btn.textContent = t.label;
+                btn.dataset.target = t.id;
+                btn.onclick = () => selectTargetConcept(t.id);
+                btn.className = t.id === activeTarget
+                    ? 'target-chip px-3 py-1 rounded-full text-xs font-extrabold bg-teal-600 text-white shadow-sm transition-all'
+                    : 'target-chip px-3 py-1 rounded-full text-xs font-bold bg-white text-teal-800 border border-teal-200 hover:bg-teal-100 transition-all';
+                container.appendChild(btn);
+            });
+        }
+
+        function selectTargetConcept(targetId) {
+            activeTarget = targetId;
+            currentQIndex = 0;
+            renderTargetChips();
+            renderCurrentActivity();
+        }
+
+        function setGameLevel(lvl) {
+            gameLevel = lvl;
+            document.querySelectorAll('.level-btn').forEach(btn => {
+                if (Number(btn.dataset.level) === lvl) {
+                    btn.className = 'level-btn px-3 py-1.5 rounded-lg text-xs font-extrabold bg-teal-600 text-white transition-all';
+                } else {
+                    btn.className = 'level-btn px-3 py-1.5 rounded-lg text-xs font-extrabold text-slate-300 hover:text-white transition-all';
+                }
+            });
+            renderCurrentActivity();
+        }
+
+        function renderCurrentActivity() {
+            document.getElementById('game-feedback').innerHTML = '';
+            document.getElementById('game-story-box').classList.add('hidden');
+            if (activeSubCat === 'memory') {
+                renderMemoryGame();
+            } else {
+                renderQuizQuestion();
+            }
+        }
+
+        function renderMemoryGame() {
+            const pairMap = { 1: 2, 2: 3, 3: 4 };
+            memoryTotalPairs = pairMap[gameLevel] || 2;
+            memoryMatchedPairs = 0;
+            memoryFirstCard = null;
+            memoryLock = false;
+
+            const chosen = memoryEmojis.slice(0, memoryTotalPairs);
+            const deck = [...chosen, ...chosen].sort(() => Math.random() - 0.5);
+
+            document.getElementById('game-visual').innerHTML = '';
+            document.getElementById('game-question').textContent = `Aynı olan ${memoryTotalPairs} çift kartı bul ve eşleştir!`;
+            document.getElementById('game-progress').textContent = `Eşleşen: 0 / ${memoryTotalPairs}`;
+            document.getElementById('game-progress-bar').style.width = '0%';
+            document.getElementById('next-q-btn').classList.add('hidden');
+
+            const optionsEl = document.getElementById('game-options');
+            optionsEl.className = `grid gap-4 max-w-xl mx-auto ${memoryTotalPairs === 2 ? 'grid-cols-2' : memoryTotalPairs === 3 ? 'grid-cols-3' : 'grid-cols-4'}`;
+            optionsEl.innerHTML = '';
+
+            deck.forEach((emoji) => {
+                const card = document.createElement('button');
+                card.dataset.emoji = emoji;
+                card.dataset.flipped = 'false';
+                card.className = 'memory-card rounded-2xl border-2 border-slate-300 bg-teal-700 hover:bg-teal-600 text-white text-4xl sm:text-5xl font-extrabold flex items-center justify-center shadow-md';
+                card.textContent = '?';
+                card.onclick = () => flipMemoryCard(card);
+                optionsEl.appendChild(card);
+            });
+        }
+
+        function flipMemoryCard(card) {
+            if (memoryLock || card.dataset.flipped === 'true' || card.classList.contains('matched')) return;
+            card.dataset.flipped = 'true';
+            card.textContent = card.dataset.emoji;
+            card.className = 'memory-card rounded-2xl border-2 border-teal-500 bg-white text-4xl sm:text-5xl font-extrabold flex items-center justify-center shadow-md';
+
+            if (!memoryFirstCard) {
+                memoryFirstCard = card;
+                return;
+            }
+
+            memoryLock = true;
+            const secondCard = card;
+            if (memoryFirstCard.dataset.emoji === secondCard.dataset.emoji) {
+                memoryFirstCard.classList.add('matched');
+                secondCard.classList.add('matched');
+                memoryMatchedPairs++;
+                score += 10;
+                streak++;
+                correctCount++;
+                updateStatsUI();
+                document.getElementById('game-progress').textContent = `Eşleşen: ${memoryMatchedPairs} / ${memoryTotalPairs}`;
+                document.getElementById('game-progress-bar').style.width = `${(memoryMatchedPairs / memoryTotalPairs) * 100}%`;
+
+                memoryFirstCard = null;
+                memoryLock = false;
+
+                if (memoryMatchedPairs === memoryTotalPairs) {
+                    showFeedback(true, 'Tebrikler! Tüm eşleri buldun!');
+                    if (document.getElementById('auto-level-toggle').checked && gameLevel < 3) {
+                        setTimeout(() => setGameLevel(gameLevel + 1), 1600);
+                    }
+                } else {
+                    showFeedback(true, 'Harika! Bir eş buldun!');
+                }
+            } else {
+                streak = 0;
+                updateStatsUI();
+                showFeedback(false, 'Bir daha deneyelim!');
+                setTimeout(() => {
+                    memoryFirstCard.textContent = '?';
+                    memoryFirstCard.dataset.flipped = 'false';
+                    memoryFirstCard.className = 'memory-card rounded-2xl border-2 border-slate-300 bg-teal-700 hover:bg-teal-600 text-white text-4xl sm:text-5xl font-extrabold flex items-center justify-center shadow-md';
+                    secondCard.textContent = '?';
+                    secondCard.dataset.flipped = 'false';
+                    secondCard.className = 'memory-card rounded-2xl border-2 border-slate-300 bg-teal-700 hover:bg-teal-600 text-white text-4xl sm:text-5xl font-extrabold flex items-center justify-center shadow-md';
+                    memoryFirstCard = null;
+                    memoryLock = false;
+                }, 900);
+            }
+        }
+
+        function renderQuizQuestion() {
+            const rawList = quizBank[activeSubCat] || [];
+            const filtered = (activeTarget !== 'tumu' && conceptTargets[activeSubCat])
+                ? rawList.filter(q => q.target === activeTarget)
+                : rawList;
+            const list = filtered.length > 0 ? filtered : rawList;
+            const item = list[currentQIndex % list.length];
+            answered = false;
+            document.getElementById('next-q-btn').classList.remove('hidden');
+
+            if (item.story) {
+                document.getElementById('game-story-box').classList.remove('hidden');
+                document.getElementById('game-story-title').textContent = item.storyTitle || 'Kısa Hikaye';
+                document.getElementById('game-story-text').textContent = item.story;
+            }
+
+            document.getElementById('game-visual').innerHTML = item.visual || '';
+            document.getElementById('game-question').textContent = item.q;
+            document.getElementById('game-progress').textContent = `Soru ${(currentQIndex % list.length) + 1} / ${list.length}`;
+            document.getElementById('game-progress-bar').style.width = `${(((currentQIndex % list.length) + 1) / list.length) * 100}%`;
+
+            const optCount = gameLevel === 1 ? 2 : gameLevel === 2 ? 3 : 4;
+            const pickedDistractors = item.distractors.slice(0, optCount - 1);
+            const shuffled = [item.answer, ...pickedDistractors].sort(() => Math.random() - 0.5);
+
+            const optionsEl = document.getElementById('game-options');
+            optionsEl.className = `grid gap-4 max-w-2xl mx-auto ${optCount === 2 ? 'grid-cols-1 sm:grid-cols-2' : optCount === 3 ? 'grid-cols-1 sm:grid-cols-3' : 'grid-cols-1 sm:grid-cols-2'}`;
+            optionsEl.innerHTML = '';
+
+            shuffled.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = 'game-option py-5 px-5 rounded-2xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50 hover:border-teal-500 text-slate-900 font-extrabold text-lg transition-all shadow-sm flex flex-col items-center justify-center gap-2 min-h-[76px]';
+                if (item.isVisualOptions && item.optionVisuals && item.optionVisuals[opt]) {
+                    btn.innerHTML = `${item.optionVisuals[opt]}<span class="text-xs font-bold text-slate-500 mt-1">${opt}</span>`;
+                } else {
+                    btn.textContent = opt;
+                }
+                btn.onclick = () => checkAnswer(opt, item.answer, btn);
+                optionsEl.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(selected, correct, clickedBtn) {
+            if (answered) return;
+            if (selected === correct) {
+                answered = true;
+                score += 10;
+                streak++;
+                correctCount++;
+                updateStatsUI();
+                clickedBtn.className = 'py-5 px-5 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-900 font-extrabold text-lg shadow-sm flex flex-col items-center justify-center gap-2 min-h-[76px]';
+                showFeedback(true, 'Harikasın! Doğru cevap (+10 puan)');
+
+                if (document.getElementById('auto-level-toggle').checked && streak > 0 && streak % 3 === 0 && gameLevel < 3) {
+                    setTimeout(() => {
+                        setGameLevel(gameLevel + 1);
+                        showFeedback(true, `Seviye ${gameLevel}'e geçtik.`);
+                    }, 1200);
+                }
+            } else {
+                streak = 0;
+                updateStatsUI();
+                clickedBtn.className = 'py-5 px-5 rounded-2xl border-2 border-rose-400 bg-rose-50 text-rose-800 font-bold text-lg flex flex-col items-center justify-center gap-2 min-h-[76px]';
+                showFeedback(false, 'Bir daha deneyelim.');
+            }
+        }
+
+        function showFeedback(isSuccess, text) {
+            const feedbackEl = document.getElementById('game-feedback');
+            feedbackEl.innerHTML = isSuccess
+                ? `<span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-100 text-emerald-900 font-extrabold text-sm sm:text-base shadow-sm">${text}</span>`
+                : `<span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-100 text-amber-900 font-extrabold text-sm sm:text-base shadow-sm">${text}</span>`;
+        }
+
+        function updateStatsUI() {
+            document.getElementById('game-score').textContent = score;
+            document.getElementById('game-streak').textContent = streak;
+            document.getElementById('game-correct-count').textContent = correctCount;
+        }
+
+        function nextQuestion() {
+            currentQIndex++;
+            renderCurrentActivity();
+        }
+
+        function resetCurrentGame() {
+            currentQIndex = 0;
+            renderCurrentActivity();
+        }
+
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tr-TR';
+            utterance.rate = 0.9;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakCurrentQuestion() {
+            speakText(document.getElementById('game-question').textContent);
+        }
+
+        function speakStory() {
+            speakText(document.getElementById('game-story-text').textContent);
+        }
+
+        selectMainCategory('kavram');
+
+        // ==========================================
+        // 4. İLETİŞİM / EĞİTİM VE DESTEK TALEBİ FORMU
+        // ==========================================
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('parent-name').value.trim();
+            const info = document.getElementById('contact-info').value.trim();
+            const eduType = document.getElementById('edu-type').value;
+            const age = document.getElementById('student-age').value.trim();
+            const area = document.getElementById('support-area').value;
+            const msg = document.getElementById('message').value.trim();
+
+            const subject = encodeURIComponent(`Eğitim ve Destek Talebi - ${name} (${eduType})`);
+            const body = encodeURIComponent(
+                `Merhaba Beyza Öğretmenim,\n\n` +
+                `Veli Adı Soyadı: ${name}\n` +
+                `İletişim: ${info}\n` +
+                `Eğitim Tercihi: ${eduType}\n` +
+                `Öğrenci Yaşı: ${age || 'Belirtilmedi'}\n` +
+                `Destek İstenen Alan: ${area}\n\n` +
+                `Mesaj: ${msg}`
+            );
+
+            document.getElementById('mailto-dynamic').href = `mailto:beyzatezcan.egt@gmail.com?subject=${subject}&body=${body}`;
+            document.getElementById('form-success').classList.remove('hidden');
+            document.getElementById('form-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    </script>
+</body>
+</html>
